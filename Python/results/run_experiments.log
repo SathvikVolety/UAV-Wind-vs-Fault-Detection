@@ -1,0 +1,37 @@
+Loading cached flight versions from /home/claude/proj/Python/results/versions.pkl
+
+=== Fold: test trajectory t1 (Diagonal) [1s]
+   [t1] stage1=energy: threshold=0.542 (51s)
+   [t1] stage1=full: threshold=0.574 (63s)
+   [t1] baselines done (268s)
+
+=== Fold: test trajectory t2 (Square) [269s]
+   [t2] stage1=energy: threshold=0.594 (48s)
+   [t2] stage1=full: threshold=0.578 (60s)
+   [t2] baselines done (270s)
+
+=== Fold: test trajectory t3 (Stepped climb) [539s]
+   [t3] stage1=energy: threshold=0.573 (46s)
+   [t3] stage1=full: threshold=0.546 (58s)
+   [t3] baselines done (252s)
+
+=== Fold: test trajectory t4 (Direct climb) [791s]
+   [t4] stage1=energy: threshold=0.577 (50s)
+   [t4] stage1=full: threshold=0.563 (63s)
+   [t4] baselines done (286s)
+
+=== Fold: test trajectory t5 (Yawing) [1077s]
+   [t5] stage1=energy: threshold=0.561 (49s)
+   [t5] stage1=full: threshold=0.573 (61s)
+   [t5] baselines done (271s)
+
+LOTO done [1350s]. Running protocol study ...
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+/usr/local/lib/python3.11/dist-packages/sklearn/metrics/_classification.py:2924: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+All done in 1511s. Results in /home/claude/proj/Python/results

@@ -1,0 +1,4 @@
+method,healthy_clean_declared_faulty,healthy_clean_n_flights,healthy_wind_declared_faulty,healthy_wind_n_flights,faulty_clean_declared_faulty,faulty_clean_n_flights,faulty_wind_declared_faulty,faulty_wind_n_flights
+Two-stage pipeline (proposed),0.06666666666666667,30,0.03333333333333333,60,0.8666666666666667,90,0.8222222222222222,180
+"Baseline (paper, clean-trained)",0.1,30,0.1,60,0.9111111111111111,90,0.8944444444444445,180
+Baseline + wind augmentation,0.13333333333333333,30,0.13333333333333333,60,0.9111111111111111,90,0.8833333333333333,180

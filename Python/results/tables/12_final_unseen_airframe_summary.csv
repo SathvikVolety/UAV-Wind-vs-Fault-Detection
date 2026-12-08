@@ -1,0 +1,10 @@
+method,condition,n_decisions,false_alarm_rate
+baseline_clean,clean,305,0.9770491803278688
+baseline_clean,wind - during episode,134,1.0
+baseline_clean,wind - outside episode,476,0.9663865546218487
+baseline_wind_aug,clean,305,0.9836065573770492
+baseline_wind_aug,wind - during episode,134,0.9925373134328358
+baseline_wind_aug,wind - outside episode,476,0.976890756302521
+two_stage_pipeline,clean,124,0.7741935483870968
+two_stage_pipeline,wind - during episode,68,0.6029411764705882
+two_stage_pipeline,wind - outside episode,185,0.7675675675675676

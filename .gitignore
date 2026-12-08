@@ -1,0 +1,18 @@
+# Raw DronePropA dataset (4.3 GB) - download separately, see Python/README.md
+raw_data/
+
+# Rebuilt by: python Python/build_cache.py
+Python/data_cache/
+
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / Office temp files
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

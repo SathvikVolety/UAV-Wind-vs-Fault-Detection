@@ -1,0 +1,73 @@
+Tables -> /home/claude/proj/Python/results/tables
+Figures -> /home/claude/proj/Plots
+                                                                      0                                1                             2
+method                                    Two-stage pipeline (proposed)  Baseline (paper, clean-trained)  Baseline + wind augmentation
+false_alarm_healthy_clean                                         0.138                            0.188                         0.185
+false_alarm_healthy_during_wind                                   0.108                            0.496                         0.242
+false_alarm_healthy_wind_outside_episode                          0.134                            0.166                         0.172
+wind_induced_false_alarm_increase                                 -0.03                            0.309                         0.058
+detection_faulty_clean                                            0.806                            0.807                          0.85
+detection_faulty_windy_all                                         0.78                            0.811                         0.829
+detection_faulty_during_wind                                      0.694                             0.84                         0.768
+balanced_accuracy_clean                                           0.834                             0.81                         0.832
+balanced_accuracy_wind                                            0.793                            0.672                         0.763
+auc_clean                                                         0.914                            0.871                          0.89
+auc_during_wind                                                   0.869                            0.747                         0.847
+n_decisions                                                        4367                            11379                         11379
+                                                           0                                1                             2
+method                         Two-stage pipeline (proposed)  Baseline (paper, clean-trained)  Baseline + wind augmentation
+healthy_clean_declared_faulty                          0.067                              0.1                         0.133
+healthy_clean_n_flights                                   30                               30                            30
+healthy_wind_declared_faulty                           0.033                              0.1                         0.133
+healthy_wind_n_flights                                    60                               60                            60
+faulty_clean_declared_faulty                           0.867                            0.911                         0.911
+faulty_clean_n_flights                                    90                               90                            90
+faulty_wind_declared_faulty                            0.822                            0.894                         0.883
+faulty_wind_n_flights                                    180                              180                           180
+                                                 method  false_alarm_healthy_clean  false_alarm_healthy_during_wind  detection_faulty_clean  detection_faulty_during_wind  balanced_accuracy_clean  balanced_accuracy_wind
+0   Stage 1 energy + audit, Stage 2 all features (MAIN)                      0.138                            0.108                   0.806                         0.694                    0.834                   0.793
+1  Stage 2 with only TS_var + R_rec (original proposal)                      0.749                            0.665                   0.744                         0.718                    0.498                   0.527
+2                       Stage 1 energy + shape features                      0.150                            0.129                   0.818                         0.703                    0.834                   0.787
+3              No periodic audit (trigger-only cascade)                      0.226                            0.141                   0.832                         0.623                    0.803                   0.741
+4                                            Buffer 1 s                      0.189                            0.165                   0.793                         0.595                    0.802                   0.715
+5                                            Buffer 2 s                      0.157                            0.121                   0.813                         0.652                    0.828                   0.765
+6                                            Buffer 3 s                      0.138                            0.108                   0.806                         0.694                    0.834                   0.793
+7                                            Buffer 5 s                      0.159                            0.111                   0.857                         0.764                    0.849                   0.826
+  stage1_features                             condition  window_flag_rate  n_windows
+0          energy                         healthy clean             0.011      19198
+1          energy                  healthy, during wind             0.233       8307
+2          energy                          faulty clean             0.014      57695
+3          energy                   faulty, during wind             0.170      22418
+4            full                         healthy clean             0.010      19198
+5            full                  healthy, during wind             0.022       8307
+6            full                          faulty clean             0.012      57695
+7            full                   faulty, during wind             0.026      22418
+8          energy  wind episodes detected (>=1 trigger)             0.542        240
+9            full  wind episodes detected (>=1 trigger)             0.183        240
+                        mean    std
+feature                            
+hf_log_rms_buf_ch3     0.049  0.004
+hf_log_rms_buf_ch1     0.041  0.005
+hf_kurtosis_buf_ch5    0.039  0.004
+hf_crest_buf_ch4       0.038  0.014
+hf_kurtosis_buf_ch4    0.037  0.007
+hf_crest_buf_ch3       0.036  0.007
+hf_complexity_buf_ch1  0.034  0.004
+hf_crest_buf_ch5       0.031  0.002
+hf_mobility_buf_ch1    0.027  0.005
+hf_mobility_buf_ch4    0.025  0.003
+hf_complexity_buf_ch0  0.025  0.003
+hf_kurtosis_buf_ch3    0.024  0.004
+hf_zcr_buf_ch1         0.023  0.004
+hf_log_rms_buf_ch0     0.022  0.004
+hf_complexity_buf_ch3  0.021  0.003
+                            method  severity  false_alarm_healthy  detection_faulty
+0    Two-stage pipeline (proposed)     light                0.133             0.759
+1    Two-stage pipeline (proposed)  moderate                0.104             0.706
+2    Two-stage pipeline (proposed)    severe                0.092             0.632
+3  Baseline (paper, clean-trained)     light                0.361             0.825
+4  Baseline (paper, clean-trained)  moderate                0.507             0.812
+5  Baseline (paper, clean-trained)    severe                0.632             0.884
+6     Baseline + wind augmentation     light                0.278             0.838
+7     Baseline + wind augmentation  moderate                0.214             0.752
+8     Baseline + wind augmentation    severe                0.233             0.712

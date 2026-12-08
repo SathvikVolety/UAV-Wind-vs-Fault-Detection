@@ -1,0 +1,5 @@
+component,single_call_median_ms,single_call_p95_ms,calls_per_s_of_flight,amortised_ms_per_decision
+Stage 1: causal filtering of newest 100 ms,0.07609349950143951,0.13876265029466595,10.0,
+Stage 1: window statistics + Isolation Forest,6.331056000362878,9.290045499892585,10.0,0.22263754499999777
+Stage 2: event features + Random Forest,11.909263999768882,16.24825155049621,,0.018811539000125777
+Baseline: 126 paper features + stacked SVM/RF,20.944714000506792,25.21410050007944,0.5,2.817551849998381

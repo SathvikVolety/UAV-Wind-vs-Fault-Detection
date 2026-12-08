@@ -1,0 +1,1081 @@
+flight,version,faulty,windy,true_severity,action,t_action_s,correct,rule
+0,0,False,False,0,CONTINUE + MAINTENANCE FLAG,8.0,False,1 of 1
+0,1,False,True,0,CONTINUE + MAINTENANCE FLAG,8.0,False,1 of 1
+0,2,False,True,0,CONTINUE + MAINTENANCE FLAG,8.0,False,1 of 1
+1,0,False,False,0,CONTINUE,,True,1 of 1
+1,1,False,True,0,LAND NOW,30.1,False,1 of 1
+1,2,False,True,0,WIND MODE (continue),,True,1 of 1
+2,0,False,False,0,LAND NOW,29.1,False,1 of 1
+2,1,False,True,0,LAND NOW,29.1,False,1 of 1
+2,2,False,True,0,LAND NOW,29.1,False,1 of 1
+5,0,False,False,0,CONTINUE + MAINTENANCE FLAG,17.6,False,1 of 1
+5,1,False,True,0,CONTINUE + MAINTENANCE FLAG,17.6,False,1 of 1
+5,2,False,True,0,CONTINUE + MAINTENANCE FLAG,17.6,False,1 of 1
+6,0,False,False,0,LAND NOW,8.0,False,1 of 1
+6,1,False,True,0,LAND NOW,8.0,False,1 of 1
+6,2,False,True,0,LAND NOW,8.0,False,1 of 1
+7,0,False,False,0,CONTINUE,,True,1 of 1
+7,1,False,True,0,WIND MODE (continue),,True,1 of 1
+7,2,False,True,0,WIND MODE (continue),,True,1 of 1
+10,0,False,False,0,LAND NOW,13.0,False,1 of 1
+10,1,False,True,0,LAND NOW,13.0,False,1 of 1
+10,2,False,True,0,LAND NOW,13.0,False,1 of 1
+11,0,False,False,0,CONTINUE + MAINTENANCE FLAG,68.0,False,1 of 1
+11,1,False,True,0,CONTINUE + MAINTENANCE FLAG,68.0,False,1 of 1
+11,2,False,True,0,WIND MODE (continue),,True,1 of 1
+12,0,False,False,0,CONTINUE,,True,1 of 1
+12,1,False,True,0,WIND MODE (continue),,True,1 of 1
+12,2,False,True,0,CONTINUE + MAINTENANCE FLAG,58.0,False,1 of 1
+15,0,False,False,0,CONTINUE,,True,1 of 1
+15,1,False,True,0,WIND MODE (continue),,True,1 of 1
+15,2,False,True,0,WIND MODE (continue),,True,1 of 1
+16,0,False,False,0,CONTINUE + MAINTENANCE FLAG,13.0,False,1 of 1
+16,1,False,True,0,CONTINUE + MAINTENANCE FLAG,33.0,False,1 of 1
+16,2,False,True,0,CONTINUE + MAINTENANCE FLAG,13.0,False,1 of 1
+17,0,False,False,0,CONTINUE,,True,1 of 1
+17,1,False,True,0,CONTINUE + MAINTENANCE FLAG,36.4,False,1 of 1
+17,2,False,True,0,CONTINUE + MAINTENANCE FLAG,34.4,False,1 of 1
+20,0,False,False,0,LAND NOW,13.0,False,1 of 1
+20,1,False,True,0,LAND NOW,13.0,False,1 of 1
+20,2,False,True,0,LAND NOW,13.0,False,1 of 1
+21,0,False,False,0,LAND NOW,23.0,False,1 of 1
+21,1,False,True,0,LAND NOW,23.0,False,1 of 1
+21,2,False,True,0,LAND NOW,27.6,False,1 of 1
+22,0,False,False,0,LAND NOW,38.4,False,1 of 1
+22,1,False,True,0,CONTINUE + MAINTENANCE FLAG,38.5,False,1 of 1
+22,2,False,True,0,CONTINUE + MAINTENANCE FLAG,38.4,False,1 of 1
+25,0,False,False,0,CONTINUE,,True,1 of 1
+25,1,False,True,0,WIND MODE (continue),,True,1 of 1
+25,2,False,True,0,WIND MODE (continue),,True,1 of 1
+26,0,False,False,0,CONTINUE + MAINTENANCE FLAG,33.0,False,1 of 1
+26,1,False,True,0,CONTINUE + MAINTENANCE FLAG,33.0,False,1 of 1
+26,2,False,True,0,CONTINUE + MAINTENANCE FLAG,38.8,False,1 of 1
+27,0,False,False,0,CONTINUE,,True,1 of 1
+27,1,False,True,0,WIND MODE (continue),,True,1 of 1
+27,2,False,True,0,WIND MODE (continue),,True,1 of 1
+28,0,False,False,0,CONTINUE,,True,1 of 1
+28,1,False,True,0,WIND MODE (continue),,True,1 of 1
+28,2,False,True,0,WIND MODE (continue),,True,1 of 1
+29,0,False,False,0,CONTINUE,,True,1 of 1
+29,1,False,True,0,WIND MODE (continue),,True,1 of 1
+29,2,False,True,0,WIND MODE (continue),,True,1 of 1
+30,0,False,False,0,CONTINUE,,True,1 of 1
+30,1,False,True,0,WIND MODE (continue),,True,1 of 1
+30,2,False,True,0,WIND MODE (continue),,True,1 of 1
+31,0,False,False,0,CONTINUE,,True,1 of 1
+31,1,False,True,0,WIND MODE (continue),,True,1 of 1
+31,2,False,True,0,WIND MODE (continue),,True,1 of 1
+32,0,False,False,0,CONTINUE,,True,1 of 1
+32,1,False,True,0,WIND MODE (continue),,True,1 of 1
+32,2,False,True,0,WIND MODE (continue),,True,1 of 1
+33,0,False,False,0,CONTINUE,,True,1 of 1
+33,1,False,True,0,WIND MODE (continue),,True,1 of 1
+33,2,False,True,0,WIND MODE (continue),,True,1 of 1
+34,0,False,False,0,CONTINUE,,True,1 of 1
+34,1,False,True,0,WIND MODE (continue),,True,1 of 1
+34,2,False,True,0,WIND MODE (continue),,True,1 of 1
+35,0,False,False,0,CONTINUE,,True,1 of 1
+35,1,False,True,0,WIND MODE (continue),,True,1 of 1
+35,2,False,True,0,WIND MODE (continue),,True,1 of 1
+36,0,False,False,0,CONTINUE,,True,1 of 1
+36,1,False,True,0,WIND MODE (continue),,True,1 of 1
+36,2,False,True,0,WIND MODE (continue),,True,1 of 1
+37,0,False,False,0,CONTINUE + MAINTENANCE FLAG,28.0,False,1 of 1
+37,1,False,True,0,CONTINUE + MAINTENANCE FLAG,28.0,False,1 of 1
+37,2,False,True,0,WIND MODE (continue),,True,1 of 1
+38,0,False,False,0,CONTINUE + MAINTENANCE FLAG,38.0,False,1 of 1
+38,1,False,True,0,WIND MODE (continue),,True,1 of 1
+38,2,False,True,0,CONTINUE + MAINTENANCE FLAG,38.0,False,1 of 1
+39,0,False,False,0,LAND NOW,43.0,False,1 of 1
+39,1,False,True,0,CONTINUE + MAINTENANCE FLAG,43.0,False,1 of 1
+39,2,False,True,0,WIND MODE (continue),,True,1 of 1
+40,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+40,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+40,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+41,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+41,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+41,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+42,0,True,False,1,LAND NOW,8.0,True,1 of 1
+42,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+42,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+43,0,True,False,1,CONTINUE,,False,1 of 1
+43,1,True,True,1,CONTINUE + MAINTENANCE FLAG,24.3,True,1 of 1
+43,2,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,1 of 1
+44,0,True,False,1,LAND NOW,8.0,True,1 of 1
+44,1,True,True,1,LAND NOW,8.0,True,1 of 1
+44,2,True,True,1,LAND NOW,8.0,True,1 of 1
+45,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.4,True,1 of 1
+45,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.4,True,1 of 1
+45,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.4,True,1 of 1
+46,0,True,False,1,CONTINUE + MAINTENANCE FLAG,28.0,True,1 of 1
+46,1,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,1 of 1
+46,2,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,1 of 1
+47,0,True,False,1,CONTINUE + MAINTENANCE FLAG,38.0,True,1 of 1
+47,1,True,True,1,CONTINUE + MAINTENANCE FLAG,37.2,True,1 of 1
+47,2,True,True,1,CONTINUE + MAINTENANCE FLAG,38.0,True,1 of 1
+48,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.9,True,1 of 1
+48,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.9,True,1 of 1
+48,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.9,True,1 of 1
+49,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+49,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+49,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+50,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+50,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+50,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+51,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+51,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+51,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+52,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+52,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+52,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+53,0,True,False,2,RETURN TO HOME,18.0,True,1 of 1
+53,1,True,True,2,RETURN TO HOME,18.0,True,1 of 1
+53,2,True,True,2,RETURN TO HOME,18.0,True,1 of 1
+54,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+54,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+54,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+55,0,True,False,2,RETURN TO HOME,18.0,True,1 of 1
+55,1,True,True,2,RETURN TO HOME,16.1,True,1 of 1
+55,2,True,True,2,RETURN TO HOME,18.0,True,1 of 1
+56,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+56,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+56,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+57,0,True,False,2,LAND NOW,8.0,True,1 of 1
+57,1,True,True,2,LAND NOW,8.0,True,1 of 1
+57,2,True,True,2,LAND NOW,8.0,True,1 of 1
+58,0,True,False,2,RETURN TO HOME,8.5,True,1 of 1
+58,1,True,True,2,RETURN TO HOME,8.5,True,1 of 1
+58,2,True,True,2,RETURN TO HOME,8.5,True,1 of 1
+59,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+59,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+59,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+60,0,True,False,3,LAND NOW,8.0,True,1 of 1
+60,1,True,True,3,LAND NOW,8.0,True,1 of 1
+60,2,True,True,3,RETURN TO HOME,8.0,True,1 of 1
+61,0,True,False,3,RETURN TO HOME,8.0,True,1 of 1
+61,1,True,True,3,RETURN TO HOME,8.0,True,1 of 1
+61,2,True,True,3,RETURN TO HOME,8.0,True,1 of 1
+62,0,True,False,3,CONTINUE + MAINTENANCE FLAG,5.2,True,1 of 1
+62,1,True,True,3,CONTINUE + MAINTENANCE FLAG,5.2,True,1 of 1
+62,2,True,True,3,CONTINUE + MAINTENANCE FLAG,5.2,True,1 of 1
+63,0,True,False,3,LAND NOW,18.0,True,1 of 1
+63,1,True,True,3,LAND NOW,18.0,True,1 of 1
+63,2,True,True,3,CONTINUE + MAINTENANCE FLAG,19.1,True,1 of 1
+64,0,True,False,3,LAND NOW,8.0,True,1 of 1
+64,1,True,True,3,RETURN TO HOME,8.0,True,1 of 1
+64,2,True,True,3,LAND NOW,8.0,True,1 of 1
+65,0,True,False,3,LAND NOW,8.0,True,1 of 1
+65,1,True,True,3,LAND NOW,8.0,True,1 of 1
+65,2,True,True,3,LAND NOW,8.0,True,1 of 1
+66,0,True,False,3,LAND NOW,8.0,True,1 of 1
+66,1,True,True,3,LAND NOW,8.0,True,1 of 1
+66,2,True,True,3,LAND NOW,8.0,True,1 of 1
+67,0,True,False,3,LAND NOW,8.0,True,1 of 1
+67,1,True,True,3,LAND NOW,8.0,True,1 of 1
+67,2,True,True,3,LAND NOW,8.0,True,1 of 1
+68,0,True,False,3,LAND NOW,8.0,True,1 of 1
+68,1,True,True,3,LAND NOW,8.0,True,1 of 1
+68,2,True,True,3,LAND NOW,8.0,True,1 of 1
+69,0,True,False,3,LAND NOW,13.0,True,1 of 1
+69,1,True,True,3,LAND NOW,13.0,True,1 of 1
+69,2,True,True,3,LAND NOW,13.0,True,1 of 1
+70,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+70,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+70,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+71,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+71,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+71,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+72,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+72,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+72,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+73,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+73,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+73,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+74,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+74,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+74,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+75,0,True,False,1,CONTINUE + MAINTENANCE FLAG,6.0,True,1 of 1
+75,1,True,True,1,CONTINUE + MAINTENANCE FLAG,6.0,True,1 of 1
+75,2,True,True,1,CONTINUE + MAINTENANCE FLAG,6.0,True,1 of 1
+76,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+76,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+76,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+77,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+77,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+77,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+78,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+78,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+78,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+79,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.4,True,1 of 1
+79,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.4,True,1 of 1
+79,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.4,True,1 of 1
+80,0,True,False,2,LAND NOW,8.0,True,1 of 1
+80,1,True,True,2,LAND NOW,8.0,True,1 of 1
+80,2,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+81,0,True,False,2,CONTINUE + MAINTENANCE FLAG,5.4,True,1 of 1
+81,1,True,True,2,CONTINUE + MAINTENANCE FLAG,5.4,True,1 of 1
+81,2,True,True,2,CONTINUE + MAINTENANCE FLAG,5.4,True,1 of 1
+82,0,True,False,2,LAND NOW,8.0,True,1 of 1
+82,1,True,True,2,LAND NOW,8.0,True,1 of 1
+82,2,True,True,2,LAND NOW,8.0,True,1 of 1
+83,0,True,False,2,CONTINUE + MAINTENANCE FLAG,5.9,True,1 of 1
+83,1,True,True,2,CONTINUE + MAINTENANCE FLAG,5.9,True,1 of 1
+83,2,True,True,2,LAND NOW,20.9,True,1 of 1
+84,0,True,False,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+84,1,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+84,2,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+85,0,True,False,2,RETURN TO HOME,10.2,True,1 of 1
+85,1,True,True,2,RETURN TO HOME,10.2,True,1 of 1
+85,2,True,True,2,CONTINUE + MAINTENANCE FLAG,10.2,True,1 of 1
+86,0,True,False,2,RETURN TO HOME,8.6,True,1 of 1
+86,1,True,True,2,RETURN TO HOME,8.6,True,1 of 1
+86,2,True,True,2,RETURN TO HOME,8.6,True,1 of 1
+87,0,True,False,2,LAND NOW,8.0,True,1 of 1
+87,1,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+87,2,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+88,0,True,False,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+88,1,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+88,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+89,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+89,1,True,True,2,LAND NOW,8.0,True,1 of 1
+89,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+90,0,True,False,3,LAND NOW,8.7,True,1 of 1
+90,1,True,True,3,LAND NOW,8.7,True,1 of 1
+90,2,True,True,3,LAND NOW,8.7,True,1 of 1
+91,0,True,False,3,LAND NOW,8.0,True,1 of 1
+91,1,True,True,3,LAND NOW,8.0,True,1 of 1
+91,2,True,True,3,LAND NOW,8.0,True,1 of 1
+92,0,True,False,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+92,1,True,True,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+92,2,True,True,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+93,0,True,False,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+93,1,True,True,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+93,2,True,True,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+94,0,True,False,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+94,1,True,True,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+94,2,True,True,3,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+95,0,True,False,3,CONTINUE + MAINTENANCE FLAG,9.1,True,1 of 1
+95,1,True,True,3,CONTINUE + MAINTENANCE FLAG,9.1,True,1 of 1
+95,2,True,True,3,LAND NOW,9.1,True,1 of 1
+96,0,True,False,3,LAND NOW,8.6,True,1 of 1
+96,1,True,True,3,LAND NOW,8.6,True,1 of 1
+96,2,True,True,3,LAND NOW,8.6,True,1 of 1
+97,0,True,False,3,LAND NOW,8.0,True,1 of 1
+97,1,True,True,3,LAND NOW,8.0,True,1 of 1
+97,2,True,True,3,LAND NOW,8.0,True,1 of 1
+98,0,True,False,3,CONTINUE + MAINTENANCE FLAG,13.0,True,1 of 1
+98,1,True,True,3,LAND NOW,14.8,True,1 of 1
+98,2,True,True,3,CONTINUE + MAINTENANCE FLAG,13.0,True,1 of 1
+99,0,True,False,3,LAND NOW,8.0,True,1 of 1
+99,1,True,True,3,LAND NOW,8.0,True,1 of 1
+99,2,True,True,3,LAND NOW,8.0,True,1 of 1
+100,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+100,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+100,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+101,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+101,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+101,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+102,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+102,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+102,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+103,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+103,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+103,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+104,0,True,False,1,CONTINUE + MAINTENANCE FLAG,6.5,True,1 of 1
+104,1,True,True,1,CONTINUE + MAINTENANCE FLAG,6.5,True,1 of 1
+104,2,True,True,1,CONTINUE + MAINTENANCE FLAG,6.5,True,1 of 1
+105,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+105,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+105,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+106,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+106,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+106,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+107,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,1 of 1
+107,1,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,1 of 1
+107,2,True,True,1,CONTINUE + MAINTENANCE FLAG,15.8,True,1 of 1
+108,0,True,False,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+108,1,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+108,2,True,True,1,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+109,0,True,False,1,CONTINUE + MAINTENANCE FLAG,13.0,True,1 of 1
+109,1,True,True,1,CONTINUE + MAINTENANCE FLAG,13.0,True,1 of 1
+109,2,True,True,1,CONTINUE + MAINTENANCE FLAG,13.0,True,1 of 1
+110,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+110,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+110,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+111,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+111,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+111,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+112,0,True,False,2,RETURN TO HOME,23.0,True,1 of 1
+112,1,True,True,2,RETURN TO HOME,23.0,True,1 of 1
+112,2,True,True,2,RETURN TO HOME,23.0,True,1 of 1
+113,0,True,False,2,RETURN TO HOME,13.0,True,1 of 1
+113,1,True,True,2,RETURN TO HOME,13.0,True,1 of 1
+113,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+114,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+114,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+114,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+115,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+115,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+115,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+116,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+116,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+116,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+117,0,True,False,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+117,1,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+117,2,True,True,2,CONTINUE + MAINTENANCE FLAG,8.0,True,1 of 1
+118,0,True,False,2,CONTINUE + MAINTENANCE FLAG,23.0,True,1 of 1
+118,1,True,True,2,CONTINUE + MAINTENANCE FLAG,21.7,True,1 of 1
+118,2,True,True,2,CONTINUE + MAINTENANCE FLAG,23.0,True,1 of 1
+119,0,True,False,2,RETURN TO HOME,8.0,True,1 of 1
+119,1,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+119,2,True,True,2,RETURN TO HOME,8.0,True,1 of 1
+120,0,True,False,3,LAND NOW,13.0,True,1 of 1
+120,1,True,True,3,LAND NOW,13.0,True,1 of 1
+120,2,True,True,3,LAND NOW,13.0,True,1 of 1
+121,0,True,False,3,LAND NOW,8.0,True,1 of 1
+121,1,True,True,3,LAND NOW,8.0,True,1 of 1
+121,2,True,True,3,LAND NOW,8.0,True,1 of 1
+122,0,True,False,3,LAND NOW,33.0,True,1 of 1
+122,1,True,True,3,LAND NOW,33.0,True,1 of 1
+122,2,True,True,3,LAND NOW,64.4,True,1 of 1
+123,0,True,False,3,LAND NOW,9.0,True,1 of 1
+123,1,True,True,3,LAND NOW,9.0,True,1 of 1
+123,2,True,True,3,CONTINUE + MAINTENANCE FLAG,9.0,True,1 of 1
+124,0,True,False,3,LAND NOW,8.0,True,1 of 1
+124,1,True,True,3,LAND NOW,8.0,True,1 of 1
+124,2,True,True,3,LAND NOW,8.0,True,1 of 1
+125,0,True,False,3,LAND NOW,15.9,True,1 of 1
+125,1,True,True,3,LAND NOW,15.9,True,1 of 1
+125,2,True,True,3,LAND NOW,15.9,True,1 of 1
+126,0,True,False,3,LAND NOW,23.0,True,1 of 1
+126,1,True,True,3,LAND NOW,23.0,True,1 of 1
+126,2,True,True,3,LAND NOW,23.0,True,1 of 1
+127,0,True,False,3,LAND NOW,8.0,True,1 of 1
+127,1,True,True,3,LAND NOW,8.0,True,1 of 1
+127,2,True,True,3,LAND NOW,8.0,True,1 of 1
+128,0,True,False,3,LAND NOW,13.0,True,1 of 1
+128,1,True,True,3,LAND NOW,13.0,True,1 of 1
+128,2,True,True,3,LAND NOW,13.0,True,1 of 1
+129,0,True,False,3,LAND NOW,8.0,True,1 of 1
+129,1,True,True,3,LAND NOW,8.0,True,1 of 1
+129,2,True,True,3,LAND NOW,8.0,True,1 of 1
+0,0,False,False,0,CONTINUE + MAINTENANCE FLAG,23.0,False,3 of 5
+0,1,False,True,0,CONTINUE + MAINTENANCE FLAG,23.0,False,3 of 5
+0,2,False,True,0,CONTINUE + MAINTENANCE FLAG,23.0,False,3 of 5
+1,0,False,False,0,CONTINUE,,True,3 of 5
+1,1,False,True,0,WIND MODE (continue),,True,3 of 5
+1,2,False,True,0,WIND MODE (continue),,True,3 of 5
+2,0,False,False,0,LAND NOW,66.9,False,3 of 5
+2,1,False,True,0,LAND NOW,65.6,False,3 of 5
+2,2,False,True,0,LAND NOW,52.8,False,3 of 5
+5,0,False,False,0,CONTINUE + MAINTENANCE FLAG,31.5,False,3 of 5
+5,1,False,True,0,CONTINUE + MAINTENANCE FLAG,37.3,False,3 of 5
+5,2,False,True,0,CONTINUE + MAINTENANCE FLAG,31.5,False,3 of 5
+6,0,False,False,0,LAND NOW,22.5,False,3 of 5
+6,1,False,True,0,LAND NOW,22.5,False,3 of 5
+6,2,False,True,0,LAND NOW,22.5,False,3 of 5
+7,0,False,False,0,CONTINUE,,True,3 of 5
+7,1,False,True,0,WIND MODE (continue),,True,3 of 5
+7,2,False,True,0,WIND MODE (continue),,True,3 of 5
+10,0,False,False,0,LAND NOW,28.0,False,3 of 5
+10,1,False,True,0,LAND NOW,28.0,False,3 of 5
+10,2,False,True,0,LAND NOW,28.0,False,3 of 5
+11,0,False,False,0,CONTINUE,,True,3 of 5
+11,1,False,True,0,WIND MODE (continue),,True,3 of 5
+11,2,False,True,0,WIND MODE (continue),,True,3 of 5
+12,0,False,False,0,CONTINUE,,True,3 of 5
+12,1,False,True,0,WIND MODE (continue),,True,3 of 5
+12,2,False,True,0,WIND MODE (continue),,True,3 of 5
+15,0,False,False,0,CONTINUE,,True,3 of 5
+15,1,False,True,0,WIND MODE (continue),,True,3 of 5
+15,2,False,True,0,WIND MODE (continue),,True,3 of 5
+16,0,False,False,0,CONTINUE,,True,3 of 5
+16,1,False,True,0,WIND MODE (continue),,True,3 of 5
+16,2,False,True,0,WIND MODE (continue),,True,3 of 5
+17,0,False,False,0,CONTINUE,,True,3 of 5
+17,1,False,True,0,WIND MODE (continue),,True,3 of 5
+17,2,False,True,0,WIND MODE (continue),,True,3 of 5
+20,0,False,False,0,LAND NOW,46.6,False,3 of 5
+20,1,False,True,0,LAND NOW,29.0,False,3 of 5
+20,2,False,True,0,WIND MODE (continue),,True,3 of 5
+21,0,False,False,0,LAND NOW,38.0,False,3 of 5
+21,1,False,True,0,WIND MODE (continue),,True,3 of 5
+21,2,False,True,0,LAND NOW,47.6,False,3 of 5
+22,0,False,False,0,CONTINUE,,True,3 of 5
+22,1,False,True,0,WIND MODE (continue),,True,3 of 5
+22,2,False,True,0,WIND MODE (continue),,True,3 of 5
+25,0,False,False,0,CONTINUE,,True,3 of 5
+25,1,False,True,0,WIND MODE (continue),,True,3 of 5
+25,2,False,True,0,WIND MODE (continue),,True,3 of 5
+26,0,False,False,0,CONTINUE,,True,3 of 5
+26,1,False,True,0,WIND MODE (continue),,True,3 of 5
+26,2,False,True,0,WIND MODE (continue),,True,3 of 5
+27,0,False,False,0,CONTINUE,,True,3 of 5
+27,1,False,True,0,WIND MODE (continue),,True,3 of 5
+27,2,False,True,0,WIND MODE (continue),,True,3 of 5
+28,0,False,False,0,CONTINUE,,True,3 of 5
+28,1,False,True,0,WIND MODE (continue),,True,3 of 5
+28,2,False,True,0,WIND MODE (continue),,True,3 of 5
+29,0,False,False,0,CONTINUE,,True,3 of 5
+29,1,False,True,0,WIND MODE (continue),,True,3 of 5
+29,2,False,True,0,WIND MODE (continue),,True,3 of 5
+30,0,False,False,0,CONTINUE,,True,3 of 5
+30,1,False,True,0,WIND MODE (continue),,True,3 of 5
+30,2,False,True,0,WIND MODE (continue),,True,3 of 5
+31,0,False,False,0,CONTINUE,,True,3 of 5
+31,1,False,True,0,WIND MODE (continue),,True,3 of 5
+31,2,False,True,0,WIND MODE (continue),,True,3 of 5
+32,0,False,False,0,CONTINUE,,True,3 of 5
+32,1,False,True,0,WIND MODE (continue),,True,3 of 5
+32,2,False,True,0,WIND MODE (continue),,True,3 of 5
+33,0,False,False,0,CONTINUE,,True,3 of 5
+33,1,False,True,0,WIND MODE (continue),,True,3 of 5
+33,2,False,True,0,WIND MODE (continue),,True,3 of 5
+34,0,False,False,0,CONTINUE,,True,3 of 5
+34,1,False,True,0,WIND MODE (continue),,True,3 of 5
+34,2,False,True,0,WIND MODE (continue),,True,3 of 5
+35,0,False,False,0,CONTINUE,,True,3 of 5
+35,1,False,True,0,WIND MODE (continue),,True,3 of 5
+35,2,False,True,0,WIND MODE (continue),,True,3 of 5
+36,0,False,False,0,CONTINUE,,True,3 of 5
+36,1,False,True,0,WIND MODE (continue),,True,3 of 5
+36,2,False,True,0,WIND MODE (continue),,True,3 of 5
+37,0,False,False,0,CONTINUE,,True,3 of 5
+37,1,False,True,0,WIND MODE (continue),,True,3 of 5
+37,2,False,True,0,WIND MODE (continue),,True,3 of 5
+38,0,False,False,0,CONTINUE,,True,3 of 5
+38,1,False,True,0,WIND MODE (continue),,True,3 of 5
+38,2,False,True,0,WIND MODE (continue),,True,3 of 5
+39,0,False,False,0,CONTINUE,,True,3 of 5
+39,1,False,True,0,WIND MODE (continue),,True,3 of 5
+39,2,False,True,0,WIND MODE (continue),,True,3 of 5
+40,0,True,False,1,CONTINUE + MAINTENANCE FLAG,26.6,True,3 of 5
+40,1,True,True,1,CONTINUE + MAINTENANCE FLAG,20.7,True,3 of 5
+40,2,True,True,1,CONTINUE + MAINTENANCE FLAG,26.0,True,3 of 5
+41,0,True,False,1,CONTINUE + MAINTENANCE FLAG,38.0,True,3 of 5
+41,1,True,True,1,CONTINUE + MAINTENANCE FLAG,38.0,True,3 of 5
+41,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+42,0,True,False,1,LAND NOW,18.0,True,3 of 5
+42,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+42,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+43,0,True,False,1,CONTINUE,,False,3 of 5
+43,1,True,True,1,WIND MODE (continue),,False,3 of 5
+43,2,True,True,1,WIND MODE (continue),,False,3 of 5
+44,0,True,False,1,LAND NOW,23.0,True,3 of 5
+44,1,True,True,1,LAND NOW,23.0,True,3 of 5
+44,2,True,True,1,LAND NOW,23.0,True,3 of 5
+45,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.4,True,3 of 5
+45,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.4,True,3 of 5
+45,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.4,True,3 of 5
+46,0,True,False,1,CONTINUE + MAINTENANCE FLAG,38.0,True,3 of 5
+46,1,True,True,1,CONTINUE + MAINTENANCE FLAG,39.1,True,3 of 5
+46,2,True,True,1,CONTINUE + MAINTENANCE FLAG,38.0,True,3 of 5
+47,0,True,False,1,CONTINUE,,False,3 of 5
+47,1,True,True,1,WIND MODE (continue),,False,3 of 5
+47,2,True,True,1,WIND MODE (continue),,False,3 of 5
+48,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.9,True,3 of 5
+48,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.9,True,3 of 5
+48,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.9,True,3 of 5
+49,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+49,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+49,2,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,3 of 5
+50,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+50,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+50,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+51,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+51,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+51,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+52,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+52,1,True,True,2,RETURN TO HOME,15.7,True,3 of 5
+52,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+53,0,True,False,2,RETURN TO HOME,28.0,True,3 of 5
+53,1,True,True,2,RETURN TO HOME,26.3,True,3 of 5
+53,2,True,True,2,RETURN TO HOME,23.4,True,3 of 5
+54,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+54,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+54,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+55,0,True,False,2,RETURN TO HOME,28.0,True,3 of 5
+55,1,True,True,2,RETURN TO HOME,26.4,True,3 of 5
+55,2,True,True,2,RETURN TO HOME,26.0,True,3 of 5
+56,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+56,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+56,2,True,True,2,RETURN TO HOME,16.7,True,3 of 5
+57,0,True,False,2,LAND NOW,23.0,True,3 of 5
+57,1,True,True,2,LAND NOW,28.0,True,3 of 5
+57,2,True,True,2,LAND NOW,23.0,True,3 of 5
+58,0,True,False,2,RETURN TO HOME,18.5,True,3 of 5
+58,1,True,True,2,RETURN TO HOME,18.5,True,3 of 5
+58,2,True,True,2,RETURN TO HOME,18.5,True,3 of 5
+59,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+59,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+59,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+60,0,True,False,3,LAND NOW,23.0,True,3 of 5
+60,1,True,True,3,LAND NOW,23.0,True,3 of 5
+60,2,True,True,3,RETURN TO HOME,21.3,True,3 of 5
+61,0,True,False,3,RETURN TO HOME,18.0,True,3 of 5
+61,1,True,True,3,RETURN TO HOME,17.0,True,3 of 5
+61,2,True,True,3,RETURN TO HOME,18.0,True,3 of 5
+62,0,True,False,3,CONTINUE + MAINTENANCE FLAG,20.5,True,3 of 5
+62,1,True,True,3,CONTINUE + MAINTENANCE FLAG,20.5,True,3 of 5
+62,2,True,True,3,CONTINUE + MAINTENANCE FLAG,19.7,True,3 of 5
+63,0,True,False,3,LAND NOW,28.0,True,3 of 5
+63,1,True,True,3,LAND NOW,28.0,True,3 of 5
+63,2,True,True,3,WIND MODE (continue),,False,3 of 5
+64,0,True,False,3,LAND NOW,18.0,True,3 of 5
+64,1,True,True,3,RETURN TO HOME,18.0,True,3 of 5
+64,2,True,True,3,LAND NOW,18.0,True,3 of 5
+65,0,True,False,3,LAND NOW,22.3,True,3 of 5
+65,1,True,True,3,LAND NOW,23.0,True,3 of 5
+65,2,True,True,3,LAND NOW,22.3,True,3 of 5
+66,0,True,False,3,LAND NOW,18.0,True,3 of 5
+66,1,True,True,3,LAND NOW,18.0,True,3 of 5
+66,2,True,True,3,LAND NOW,18.0,True,3 of 5
+67,0,True,False,3,LAND NOW,28.0,True,3 of 5
+67,1,True,True,3,LAND NOW,41.4,True,3 of 5
+67,2,True,True,3,LAND NOW,28.0,True,3 of 5
+68,0,True,False,3,LAND NOW,18.0,True,3 of 5
+68,1,True,True,3,LAND NOW,18.0,True,3 of 5
+68,2,True,True,3,LAND NOW,23.0,True,3 of 5
+69,0,True,False,3,LAND NOW,23.0,True,3 of 5
+69,1,True,True,3,LAND NOW,23.0,True,3 of 5
+69,2,True,True,3,LAND NOW,28.0,True,3 of 5
+70,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+70,1,True,True,1,CONTINUE + MAINTENANCE FLAG,38.9,True,3 of 5
+70,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+71,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+71,1,True,True,1,CONTINUE + MAINTENANCE FLAG,43.0,True,3 of 5
+71,2,True,True,1,CONTINUE + MAINTENANCE FLAG,22.1,True,3 of 5
+72,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+72,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+72,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+73,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+73,1,True,True,1,CONTINUE + MAINTENANCE FLAG,21.5,True,3 of 5
+73,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+74,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+74,1,True,True,1,CONTINUE + MAINTENANCE FLAG,17.2,True,3 of 5
+74,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+75,0,True,False,1,CONTINUE + MAINTENANCE FLAG,16.3,True,3 of 5
+75,1,True,True,1,CONTINUE + MAINTENANCE FLAG,16.3,True,3 of 5
+75,2,True,True,1,CONTINUE + MAINTENANCE FLAG,16.3,True,3 of 5
+76,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+76,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+76,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+77,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+77,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+77,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+78,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+78,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+78,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+79,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.4,True,3 of 5
+79,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.4,True,3 of 5
+79,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.4,True,3 of 5
+80,0,True,False,2,LAND NOW,18.0,True,3 of 5
+80,1,True,True,2,LAND NOW,18.0,True,3 of 5
+80,2,True,True,2,CONTINUE + MAINTENANCE FLAG,20.4,True,3 of 5
+81,0,True,False,2,CONTINUE + MAINTENANCE FLAG,15.7,True,3 of 5
+81,1,True,True,2,CONTINUE + MAINTENANCE FLAG,15.7,True,3 of 5
+81,2,True,True,2,CONTINUE + MAINTENANCE FLAG,15.7,True,3 of 5
+82,0,True,False,2,LAND NOW,28.0,True,3 of 5
+82,1,True,True,2,LAND NOW,28.0,True,3 of 5
+82,2,True,True,2,LAND NOW,28.0,True,3 of 5
+83,0,True,False,2,CONTINUE + MAINTENANCE FLAG,21.2,True,3 of 5
+83,1,True,True,2,CONTINUE + MAINTENANCE FLAG,21.2,True,3 of 5
+83,2,True,True,2,LAND NOW,30.9,True,3 of 5
+84,0,True,False,2,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+84,1,True,True,2,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+84,2,True,True,2,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+85,0,True,False,2,RETURN TO HOME,20.2,True,3 of 5
+85,1,True,True,2,RETURN TO HOME,20.2,True,3 of 5
+85,2,True,True,2,CONTINUE + MAINTENANCE FLAG,20.2,True,3 of 5
+86,0,True,False,2,RETURN TO HOME,18.6,True,3 of 5
+86,1,True,True,2,RETURN TO HOME,18.6,True,3 of 5
+86,2,True,True,2,RETURN TO HOME,18.6,True,3 of 5
+87,0,True,False,2,LAND NOW,18.0,True,3 of 5
+87,1,True,True,2,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+87,2,True,True,2,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+88,0,True,False,2,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+88,1,True,True,2,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+88,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+89,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+89,1,True,True,2,LAND NOW,18.0,True,3 of 5
+89,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+90,0,True,False,3,LAND NOW,22.0,True,3 of 5
+90,1,True,True,3,LAND NOW,22.0,True,3 of 5
+90,2,True,True,3,LAND NOW,27.3,True,3 of 5
+91,0,True,False,3,LAND NOW,18.0,True,3 of 5
+91,1,True,True,3,LAND NOW,18.0,True,3 of 5
+91,2,True,True,3,LAND NOW,18.0,True,3 of 5
+92,0,True,False,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+92,1,True,True,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+92,2,True,True,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+93,0,True,False,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+93,1,True,True,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+93,2,True,True,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+94,0,True,False,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+94,1,True,True,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+94,2,True,True,3,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+95,0,True,False,3,CONTINUE + MAINTENANCE FLAG,24.1,True,3 of 5
+95,1,True,True,3,CONTINUE + MAINTENANCE FLAG,24.1,True,3 of 5
+95,2,True,True,3,LAND NOW,25.6,True,3 of 5
+96,0,True,False,3,LAND NOW,18.6,True,3 of 5
+96,1,True,True,3,LAND NOW,18.6,True,3 of 5
+96,2,True,True,3,LAND NOW,18.6,True,3 of 5
+97,0,True,False,3,LAND NOW,18.0,True,3 of 5
+97,1,True,True,3,LAND NOW,18.0,True,3 of 5
+97,2,True,True,3,LAND NOW,18.0,True,3 of 5
+98,0,True,False,3,CONTINUE,,False,3 of 5
+98,1,True,True,3,WIND MODE (continue),,False,3 of 5
+98,2,True,True,3,WIND MODE (continue),,False,3 of 5
+99,0,True,False,3,LAND NOW,27.8,True,3 of 5
+99,1,True,True,3,LAND NOW,27.8,True,3 of 5
+99,2,True,True,3,LAND NOW,28.0,True,3 of 5
+100,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+100,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+100,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+101,0,True,False,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+101,1,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+101,2,True,True,1,CONTINUE + MAINTENANCE FLAG,18.0,True,3 of 5
+102,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+102,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+102,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+103,0,True,False,1,CONTINUE + MAINTENANCE FLAG,17.5,True,3 of 5
+103,1,True,True,1,CONTINUE + MAINTENANCE FLAG,17.5,True,3 of 5
+103,2,True,True,1,CONTINUE + MAINTENANCE FLAG,17.5,True,3 of 5
+104,0,True,False,1,CONTINUE + MAINTENANCE FLAG,16.8,True,3 of 5
+104,1,True,True,1,CONTINUE + MAINTENANCE FLAG,16.8,True,3 of 5
+104,2,True,True,1,CONTINUE + MAINTENANCE FLAG,16.8,True,3 of 5
+105,0,True,False,1,CONTINUE + MAINTENANCE FLAG,28.0,True,3 of 5
+105,1,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,3 of 5
+105,2,True,True,1,CONTINUE + MAINTENANCE FLAG,31.1,True,3 of 5
+106,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+106,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+106,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+107,0,True,False,1,CONTINUE + MAINTENANCE FLAG,43.0,True,3 of 5
+107,1,True,True,1,CONTINUE + MAINTENANCE FLAG,43.0,True,3 of 5
+107,2,True,True,1,CONTINUE + MAINTENANCE FLAG,59.6,True,3 of 5
+108,0,True,False,1,CONTINUE + MAINTENANCE FLAG,28.0,True,3 of 5
+108,1,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,3 of 5
+108,2,True,True,1,CONTINUE + MAINTENANCE FLAG,41.2,True,3 of 5
+109,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+109,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+109,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+110,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+110,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+110,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+111,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+111,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+111,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+112,0,True,False,2,RETURN TO HOME,33.0,True,3 of 5
+112,1,True,True,2,RETURN TO HOME,33.0,True,3 of 5
+112,2,True,True,2,RETURN TO HOME,33.0,True,3 of 5
+113,0,True,False,2,RETURN TO HOME,23.0,True,3 of 5
+113,1,True,True,2,RETURN TO HOME,23.0,True,3 of 5
+113,2,True,True,2,RETURN TO HOME,13.4,True,3 of 5
+114,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+114,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+114,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+115,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+115,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+115,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+116,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+116,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+116,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+117,0,True,False,2,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+117,1,True,True,2,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+117,2,True,True,2,CONTINUE + MAINTENANCE FLAG,23.0,True,3 of 5
+118,0,True,False,2,CONTINUE,,False,3 of 5
+118,1,True,True,2,WIND MODE (continue),,False,3 of 5
+118,2,True,True,2,WIND MODE (continue),,False,3 of 5
+119,0,True,False,2,RETURN TO HOME,18.0,True,3 of 5
+119,1,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+119,2,True,True,2,RETURN TO HOME,18.0,True,3 of 5
+120,0,True,False,3,LAND NOW,48.0,True,3 of 5
+120,1,True,True,3,LAND NOW,53.0,True,3 of 5
+120,2,True,True,3,LAND NOW,48.0,True,3 of 5
+121,0,True,False,3,LAND NOW,18.0,True,3 of 5
+121,1,True,True,3,LAND NOW,32.7,True,3 of 5
+121,2,True,True,3,LAND NOW,18.0,True,3 of 5
+122,0,True,False,3,CONTINUE,,False,3 of 5
+122,1,True,True,3,WIND MODE (continue),,False,3 of 5
+122,2,True,True,3,WIND MODE (continue),,False,3 of 5
+123,0,True,False,3,LAND NOW,19.0,True,3 of 5
+123,1,True,True,3,LAND NOW,19.0,True,3 of 5
+123,2,True,True,3,CONTINUE + MAINTENANCE FLAG,19.0,True,3 of 5
+124,0,True,False,3,LAND NOW,18.0,True,3 of 5
+124,1,True,True,3,LAND NOW,18.0,True,3 of 5
+124,2,True,True,3,LAND NOW,18.0,True,3 of 5
+125,0,True,False,3,LAND NOW,25.9,True,3 of 5
+125,1,True,True,3,LAND NOW,50.9,True,3 of 5
+125,2,True,True,3,LAND NOW,25.9,True,3 of 5
+126,0,True,False,3,LAND NOW,43.0,True,3 of 5
+126,1,True,True,3,LAND NOW,43.0,True,3 of 5
+126,2,True,True,3,LAND NOW,43.0,True,3 of 5
+127,0,True,False,3,CONTINUE,,False,3 of 5
+127,1,True,True,3,WIND MODE (continue),,False,3 of 5
+127,2,True,True,3,WIND MODE (continue),,False,3 of 5
+128,0,True,False,3,CONTINUE,,False,3 of 5
+128,1,True,True,3,LAND NOW,23.0,True,3 of 5
+128,2,True,True,3,WIND MODE (continue),,False,3 of 5
+129,0,True,False,3,LAND NOW,18.0,True,3 of 5
+129,1,True,True,3,LAND NOW,18.0,True,3 of 5
+129,2,True,True,3,WIND MODE (continue),,False,3 of 5
+0,0,False,False,0,CONTINUE + MAINTENANCE FLAG,28.0,False,4 of 5
+0,1,False,True,0,CONTINUE + MAINTENANCE FLAG,28.0,False,4 of 5
+0,2,False,True,0,CONTINUE + MAINTENANCE FLAG,28.0,False,4 of 5
+1,0,False,False,0,CONTINUE,,True,4 of 5
+1,1,False,True,0,WIND MODE (continue),,True,4 of 5
+1,2,False,True,0,WIND MODE (continue),,True,4 of 5
+2,0,False,False,0,CONTINUE,,True,4 of 5
+2,1,False,True,0,WIND MODE (continue),,True,4 of 5
+2,2,False,True,0,LAND NOW,56.6,False,4 of 5
+5,0,False,False,0,CONTINUE + MAINTENANCE FLAG,36.5,False,4 of 5
+5,1,False,True,0,WIND MODE (continue),,True,4 of 5
+5,2,False,True,0,CONTINUE + MAINTENANCE FLAG,36.5,False,4 of 5
+6,0,False,False,0,CONTINUE,,True,4 of 5
+6,1,False,True,0,WIND MODE (continue),,True,4 of 5
+6,2,False,True,0,WIND MODE (continue),,True,4 of 5
+7,0,False,False,0,CONTINUE,,True,4 of 5
+7,1,False,True,0,WIND MODE (continue),,True,4 of 5
+7,2,False,True,0,WIND MODE (continue),,True,4 of 5
+10,0,False,False,0,CONTINUE,,True,4 of 5
+10,1,False,True,0,WIND MODE (continue),,True,4 of 5
+10,2,False,True,0,WIND MODE (continue),,True,4 of 5
+11,0,False,False,0,CONTINUE,,True,4 of 5
+11,1,False,True,0,WIND MODE (continue),,True,4 of 5
+11,2,False,True,0,WIND MODE (continue),,True,4 of 5
+12,0,False,False,0,CONTINUE,,True,4 of 5
+12,1,False,True,0,WIND MODE (continue),,True,4 of 5
+12,2,False,True,0,WIND MODE (continue),,True,4 of 5
+15,0,False,False,0,CONTINUE,,True,4 of 5
+15,1,False,True,0,WIND MODE (continue),,True,4 of 5
+15,2,False,True,0,WIND MODE (continue),,True,4 of 5
+16,0,False,False,0,CONTINUE,,True,4 of 5
+16,1,False,True,0,WIND MODE (continue),,True,4 of 5
+16,2,False,True,0,WIND MODE (continue),,True,4 of 5
+17,0,False,False,0,CONTINUE,,True,4 of 5
+17,1,False,True,0,WIND MODE (continue),,True,4 of 5
+17,2,False,True,0,WIND MODE (continue),,True,4 of 5
+20,0,False,False,0,CONTINUE,,True,4 of 5
+20,1,False,True,0,WIND MODE (continue),,True,4 of 5
+20,2,False,True,0,WIND MODE (continue),,True,4 of 5
+21,0,False,False,0,CONTINUE,,True,4 of 5
+21,1,False,True,0,WIND MODE (continue),,True,4 of 5
+21,2,False,True,0,WIND MODE (continue),,True,4 of 5
+22,0,False,False,0,CONTINUE,,True,4 of 5
+22,1,False,True,0,WIND MODE (continue),,True,4 of 5
+22,2,False,True,0,WIND MODE (continue),,True,4 of 5
+25,0,False,False,0,CONTINUE,,True,4 of 5
+25,1,False,True,0,WIND MODE (continue),,True,4 of 5
+25,2,False,True,0,WIND MODE (continue),,True,4 of 5
+26,0,False,False,0,CONTINUE,,True,4 of 5
+26,1,False,True,0,WIND MODE (continue),,True,4 of 5
+26,2,False,True,0,WIND MODE (continue),,True,4 of 5
+27,0,False,False,0,CONTINUE,,True,4 of 5
+27,1,False,True,0,WIND MODE (continue),,True,4 of 5
+27,2,False,True,0,WIND MODE (continue),,True,4 of 5
+28,0,False,False,0,CONTINUE,,True,4 of 5
+28,1,False,True,0,WIND MODE (continue),,True,4 of 5
+28,2,False,True,0,WIND MODE (continue),,True,4 of 5
+29,0,False,False,0,CONTINUE,,True,4 of 5
+29,1,False,True,0,WIND MODE (continue),,True,4 of 5
+29,2,False,True,0,WIND MODE (continue),,True,4 of 5
+30,0,False,False,0,CONTINUE,,True,4 of 5
+30,1,False,True,0,WIND MODE (continue),,True,4 of 5
+30,2,False,True,0,WIND MODE (continue),,True,4 of 5
+31,0,False,False,0,CONTINUE,,True,4 of 5
+31,1,False,True,0,WIND MODE (continue),,True,4 of 5
+31,2,False,True,0,WIND MODE (continue),,True,4 of 5
+32,0,False,False,0,CONTINUE,,True,4 of 5
+32,1,False,True,0,WIND MODE (continue),,True,4 of 5
+32,2,False,True,0,WIND MODE (continue),,True,4 of 5
+33,0,False,False,0,CONTINUE,,True,4 of 5
+33,1,False,True,0,WIND MODE (continue),,True,4 of 5
+33,2,False,True,0,WIND MODE (continue),,True,4 of 5
+34,0,False,False,0,CONTINUE,,True,4 of 5
+34,1,False,True,0,WIND MODE (continue),,True,4 of 5
+34,2,False,True,0,WIND MODE (continue),,True,4 of 5
+35,0,False,False,0,CONTINUE,,True,4 of 5
+35,1,False,True,0,WIND MODE (continue),,True,4 of 5
+35,2,False,True,0,WIND MODE (continue),,True,4 of 5
+36,0,False,False,0,CONTINUE,,True,4 of 5
+36,1,False,True,0,WIND MODE (continue),,True,4 of 5
+36,2,False,True,0,WIND MODE (continue),,True,4 of 5
+37,0,False,False,0,CONTINUE,,True,4 of 5
+37,1,False,True,0,WIND MODE (continue),,True,4 of 5
+37,2,False,True,0,WIND MODE (continue),,True,4 of 5
+38,0,False,False,0,CONTINUE,,True,4 of 5
+38,1,False,True,0,WIND MODE (continue),,True,4 of 5
+38,2,False,True,0,WIND MODE (continue),,True,4 of 5
+39,0,False,False,0,CONTINUE,,True,4 of 5
+39,1,False,True,0,WIND MODE (continue),,True,4 of 5
+39,2,False,True,0,WIND MODE (continue),,True,4 of 5
+40,0,True,False,1,CONTINUE + MAINTENANCE FLAG,35.0,True,4 of 5
+40,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.5,True,4 of 5
+40,2,True,True,1,CONTINUE + MAINTENANCE FLAG,35.0,True,4 of 5
+41,0,True,False,1,CONTINUE + MAINTENANCE FLAG,43.0,True,4 of 5
+41,1,True,True,1,WIND MODE (continue),,False,4 of 5
+41,2,True,True,1,CONTINUE + MAINTENANCE FLAG,36.9,True,4 of 5
+42,0,True,False,1,LAND NOW,23.0,True,4 of 5
+42,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+42,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+43,0,True,False,1,CONTINUE,,False,4 of 5
+43,1,True,True,1,WIND MODE (continue),,False,4 of 5
+43,2,True,True,1,WIND MODE (continue),,False,4 of 5
+44,0,True,False,1,LAND NOW,43.0,True,4 of 5
+44,1,True,True,1,LAND NOW,43.0,True,4 of 5
+44,2,True,True,1,LAND NOW,51.9,True,4 of 5
+45,0,True,False,1,CONTINUE + MAINTENANCE FLAG,37.4,True,4 of 5
+45,1,True,True,1,CONTINUE + MAINTENANCE FLAG,37.4,True,4 of 5
+45,2,True,True,1,CONTINUE + MAINTENANCE FLAG,37.4,True,4 of 5
+46,0,True,False,1,CONTINUE,,False,4 of 5
+46,1,True,True,1,WIND MODE (continue),,False,4 of 5
+46,2,True,True,1,WIND MODE (continue),,False,4 of 5
+47,0,True,False,1,CONTINUE,,False,4 of 5
+47,1,True,True,1,WIND MODE (continue),,False,4 of 5
+47,2,True,True,1,WIND MODE (continue),,False,4 of 5
+48,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.9,True,4 of 5
+48,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.9,True,4 of 5
+48,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.9,True,4 of 5
+49,0,True,False,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+49,1,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+49,2,True,True,1,CONTINUE + MAINTENANCE FLAG,38.0,True,4 of 5
+50,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+50,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+50,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+51,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+51,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+51,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+52,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+52,1,True,True,2,RETURN TO HOME,21.0,True,4 of 5
+52,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+53,0,True,False,2,RETURN TO HOME,33.0,True,4 of 5
+53,1,True,True,2,RETURN TO HOME,29.0,True,4 of 5
+53,2,True,True,2,RETURN TO HOME,26.1,True,4 of 5
+54,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+54,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+54,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+55,0,True,False,2,RETURN TO HOME,33.0,True,4 of 5
+55,1,True,True,2,RETURN TO HOME,31.4,True,4 of 5
+55,2,True,True,2,RETURN TO HOME,31.3,True,4 of 5
+56,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+56,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+56,2,True,True,2,RETURN TO HOME,24.8,True,4 of 5
+57,0,True,False,2,LAND NOW,28.0,True,4 of 5
+57,1,True,True,2,LAND NOW,38.0,True,4 of 5
+57,2,True,True,2,LAND NOW,28.0,True,4 of 5
+58,0,True,False,2,RETURN TO HOME,23.5,True,4 of 5
+58,1,True,True,2,RETURN TO HOME,23.5,True,4 of 5
+58,2,True,True,2,RETURN TO HOME,23.5,True,4 of 5
+59,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+59,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+59,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+60,0,True,False,3,LAND NOW,28.0,True,4 of 5
+60,1,True,True,3,LAND NOW,28.0,True,4 of 5
+60,2,True,True,3,RETURN TO HOME,36.6,True,4 of 5
+61,0,True,False,3,RETURN TO HOME,23.0,True,4 of 5
+61,1,True,True,3,RETURN TO HOME,19.8,True,4 of 5
+61,2,True,True,3,RETURN TO HOME,23.0,True,4 of 5
+62,0,True,False,3,CONTINUE + MAINTENANCE FLAG,25.5,True,4 of 5
+62,1,True,True,3,CONTINUE + MAINTENANCE FLAG,25.5,True,4 of 5
+62,2,True,True,3,CONTINUE + MAINTENANCE FLAG,24.7,True,4 of 5
+63,0,True,False,3,CONTINUE,,False,4 of 5
+63,1,True,True,3,CONTINUE,,False,4 of 5
+63,2,True,True,3,WIND MODE (continue),,False,4 of 5
+64,0,True,False,3,LAND NOW,23.0,True,4 of 5
+64,1,True,True,3,RETURN TO HOME,23.0,True,4 of 5
+64,2,True,True,3,LAND NOW,23.0,True,4 of 5
+65,0,True,False,3,CONTINUE,,False,4 of 5
+65,1,True,True,3,LAND NOW,33.3,True,4 of 5
+65,2,True,True,3,WIND MODE (continue),,False,4 of 5
+66,0,True,False,3,LAND NOW,23.0,True,4 of 5
+66,1,True,True,3,LAND NOW,23.0,True,4 of 5
+66,2,True,True,3,LAND NOW,23.0,True,4 of 5
+67,0,True,False,3,LAND NOW,38.0,True,4 of 5
+67,1,True,True,3,LAND NOW,46.4,True,4 of 5
+67,2,True,True,3,LAND NOW,38.0,True,4 of 5
+68,0,True,False,3,LAND NOW,23.0,True,4 of 5
+68,1,True,True,3,LAND NOW,23.0,True,4 of 5
+68,2,True,True,3,LAND NOW,28.0,True,4 of 5
+69,0,True,False,3,LAND NOW,28.0,True,4 of 5
+69,1,True,True,3,LAND NOW,28.0,True,4 of 5
+69,2,True,True,3,LAND NOW,33.0,True,4 of 5
+70,0,True,False,1,CONTINUE + MAINTENANCE FLAG,48.0,True,4 of 5
+70,1,True,True,1,CONTINUE + MAINTENANCE FLAG,48.9,True,4 of 5
+70,2,True,True,1,CONTINUE + MAINTENANCE FLAG,48.0,True,4 of 5
+71,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+71,1,True,True,1,CONTINUE + MAINTENANCE FLAG,48.0,True,4 of 5
+71,2,True,True,1,CONTINUE + MAINTENANCE FLAG,27.1,True,4 of 5
+72,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+72,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+72,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+73,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+73,1,True,True,1,CONTINUE + MAINTENANCE FLAG,36.8,True,4 of 5
+73,2,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+74,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+74,1,True,True,1,CONTINUE + MAINTENANCE FLAG,22.5,True,4 of 5
+74,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+75,0,True,False,1,CONTINUE + MAINTENANCE FLAG,21.3,True,4 of 5
+75,1,True,True,1,CONTINUE + MAINTENANCE FLAG,21.3,True,4 of 5
+75,2,True,True,1,CONTINUE + MAINTENANCE FLAG,21.3,True,4 of 5
+76,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+76,1,True,True,1,CONTINUE + MAINTENANCE FLAG,22.6,True,4 of 5
+76,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+77,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+77,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+77,2,True,True,1,CONTINUE + MAINTENANCE FLAG,20.7,True,4 of 5
+78,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+78,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+78,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+79,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.4,True,4 of 5
+79,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.4,True,4 of 5
+79,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.4,True,4 of 5
+80,0,True,False,2,LAND NOW,23.0,True,4 of 5
+80,1,True,True,2,LAND NOW,23.0,True,4 of 5
+80,2,True,True,2,CONTINUE + MAINTENANCE FLAG,25.7,True,4 of 5
+81,0,True,False,2,CONTINUE + MAINTENANCE FLAG,25.7,True,4 of 5
+81,1,True,True,2,CONTINUE + MAINTENANCE FLAG,25.7,True,4 of 5
+81,2,True,True,2,CONTINUE + MAINTENANCE FLAG,25.7,True,4 of 5
+82,0,True,False,2,LAND NOW,43.0,True,4 of 5
+82,1,True,True,2,LAND NOW,43.0,True,4 of 5
+82,2,True,True,2,LAND NOW,43.0,True,4 of 5
+83,0,True,False,2,CONTINUE + MAINTENANCE FLAG,26.2,True,4 of 5
+83,1,True,True,2,WIND MODE (continue),,False,4 of 5
+83,2,True,True,2,LAND NOW,35.9,True,4 of 5
+84,0,True,False,2,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+84,1,True,True,2,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+84,2,True,True,2,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+85,0,True,False,2,RETURN TO HOME,22.9,True,4 of 5
+85,1,True,True,2,RETURN TO HOME,22.9,True,4 of 5
+85,2,True,True,2,CONTINUE + MAINTENANCE FLAG,25.2,True,4 of 5
+86,0,True,False,2,RETURN TO HOME,23.6,True,4 of 5
+86,1,True,True,2,RETURN TO HOME,23.6,True,4 of 5
+86,2,True,True,2,RETURN TO HOME,23.6,True,4 of 5
+87,0,True,False,2,LAND NOW,23.0,True,4 of 5
+87,1,True,True,2,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+87,2,True,True,2,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+88,0,True,False,2,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+88,1,True,True,2,CONTINUE + MAINTENANCE FLAG,20.8,True,4 of 5
+88,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+89,0,True,False,2,RETURN TO HOME,21.2,True,4 of 5
+89,1,True,True,2,LAND NOW,21.2,True,4 of 5
+89,2,True,True,2,RETURN TO HOME,21.2,True,4 of 5
+90,0,True,False,3,LAND NOW,27.3,True,4 of 5
+90,1,True,True,3,LAND NOW,27.3,True,4 of 5
+90,2,True,True,3,LAND NOW,42.3,True,4 of 5
+91,0,True,False,3,LAND NOW,23.0,True,4 of 5
+91,1,True,True,3,LAND NOW,23.0,True,4 of 5
+91,2,True,True,3,LAND NOW,23.0,True,4 of 5
+92,0,True,False,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+92,1,True,True,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+92,2,True,True,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+93,0,True,False,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+93,1,True,True,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+93,2,True,True,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+94,0,True,False,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+94,1,True,True,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+94,2,True,True,3,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+95,0,True,False,3,CONTINUE + MAINTENANCE FLAG,28.2,True,4 of 5
+95,1,True,True,3,CONTINUE + MAINTENANCE FLAG,28.2,True,4 of 5
+95,2,True,True,3,LAND NOW,31.7,True,4 of 5
+96,0,True,False,3,LAND NOW,23.6,True,4 of 5
+96,1,True,True,3,LAND NOW,23.6,True,4 of 5
+96,2,True,True,3,LAND NOW,23.6,True,4 of 5
+97,0,True,False,3,LAND NOW,23.0,True,4 of 5
+97,1,True,True,3,LAND NOW,23.0,True,4 of 5
+97,2,True,True,3,LAND NOW,23.0,True,4 of 5
+98,0,True,False,3,CONTINUE,,False,4 of 5
+98,1,True,True,3,WIND MODE (continue),,False,4 of 5
+98,2,True,True,3,WIND MODE (continue),,False,4 of 5
+99,0,True,False,3,LAND NOW,47.8,True,4 of 5
+99,1,True,True,3,LAND NOW,47.8,True,4 of 5
+99,2,True,True,3,LAND NOW,48.0,True,4 of 5
+100,0,True,False,1,CONTINUE + MAINTENANCE FLAG,20.7,True,4 of 5
+100,1,True,True,1,CONTINUE + MAINTENANCE FLAG,20.7,True,4 of 5
+100,2,True,True,1,CONTINUE + MAINTENANCE FLAG,20.7,True,4 of 5
+101,0,True,False,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+101,1,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+101,2,True,True,1,CONTINUE + MAINTENANCE FLAG,23.0,True,4 of 5
+102,0,True,False,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+102,1,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+102,2,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+103,0,True,False,1,CONTINUE + MAINTENANCE FLAG,20.7,True,4 of 5
+103,1,True,True,1,CONTINUE + MAINTENANCE FLAG,20.7,True,4 of 5
+103,2,True,True,1,CONTINUE + MAINTENANCE FLAG,22.5,True,4 of 5
+104,0,True,False,1,CONTINUE + MAINTENANCE FLAG,21.8,True,4 of 5
+104,1,True,True,1,CONTINUE + MAINTENANCE FLAG,21.8,True,4 of 5
+104,2,True,True,1,CONTINUE + MAINTENANCE FLAG,21.8,True,4 of 5
+105,0,True,False,1,CONTINUE + MAINTENANCE FLAG,38.0,True,4 of 5
+105,1,True,True,1,CONTINUE + MAINTENANCE FLAG,73.0,True,4 of 5
+105,2,True,True,1,CONTINUE + MAINTENANCE FLAG,36.4,True,4 of 5
+106,0,True,False,1,CONTINUE + MAINTENANCE FLAG,38.0,True,4 of 5
+106,1,True,True,1,CONTINUE + MAINTENANCE FLAG,38.0,True,4 of 5
+106,2,True,True,1,CONTINUE + MAINTENANCE FLAG,38.0,True,4 of 5
+107,0,True,False,1,CONTINUE,,False,4 of 5
+107,1,True,True,1,WIND MODE (continue),,False,4 of 5
+107,2,True,True,1,WIND MODE (continue),,False,4 of 5
+108,0,True,False,1,CONTINUE,,False,4 of 5
+108,1,True,True,1,WIND MODE (continue),,False,4 of 5
+108,2,True,True,1,CONTINUE + MAINTENANCE FLAG,46.2,True,4 of 5
+109,0,True,False,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+109,1,True,True,1,CONTINUE + MAINTENANCE FLAG,27.5,True,4 of 5
+109,2,True,True,1,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+110,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+110,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+110,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+111,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+111,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+111,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+112,0,True,False,2,RETURN TO HOME,38.0,True,4 of 5
+112,1,True,True,2,RETURN TO HOME,38.0,True,4 of 5
+112,2,True,True,2,RETURN TO HOME,38.0,True,4 of 5
+113,0,True,False,2,RETURN TO HOME,28.0,True,4 of 5
+113,1,True,True,2,RETURN TO HOME,25.8,True,4 of 5
+113,2,True,True,2,RETURN TO HOME,16.1,True,4 of 5
+114,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+114,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+114,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+115,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+115,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+115,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+116,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+116,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+116,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+117,0,True,False,2,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+117,1,True,True,2,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+117,2,True,True,2,CONTINUE + MAINTENANCE FLAG,28.0,True,4 of 5
+118,0,True,False,2,CONTINUE,,False,4 of 5
+118,1,True,True,2,WIND MODE (continue),,False,4 of 5
+118,2,True,True,2,WIND MODE (continue),,False,4 of 5
+119,0,True,False,2,RETURN TO HOME,23.0,True,4 of 5
+119,1,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+119,2,True,True,2,RETURN TO HOME,23.0,True,4 of 5
+120,0,True,False,3,LAND NOW,51.4,True,4 of 5
+120,1,True,True,3,LAND NOW,62.1,True,4 of 5
+120,2,True,True,3,LAND NOW,51.4,True,4 of 5
+121,0,True,False,3,LAND NOW,23.0,True,4 of 5
+121,1,True,True,3,LAND NOW,37.7,True,4 of 5
+121,2,True,True,3,LAND NOW,23.0,True,4 of 5
+122,0,True,False,3,CONTINUE,,False,4 of 5
+122,1,True,True,3,WIND MODE (continue),,False,4 of 5
+122,2,True,True,3,WIND MODE (continue),,False,4 of 5
+123,0,True,False,3,LAND NOW,24.0,True,4 of 5
+123,1,True,True,3,LAND NOW,24.0,True,4 of 5
+123,2,True,True,3,CONTINUE + MAINTENANCE FLAG,24.0,True,4 of 5
+124,0,True,False,3,LAND NOW,21.0,True,4 of 5
+124,1,True,True,3,LAND NOW,21.0,True,4 of 5
+124,2,True,True,3,LAND NOW,21.0,True,4 of 5
+125,0,True,False,3,LAND NOW,30.9,True,4 of 5
+125,1,True,True,3,LAND NOW,55.9,True,4 of 5
+125,2,True,True,3,LAND NOW,30.9,True,4 of 5
+126,0,True,False,3,CONTINUE,,False,4 of 5
+126,1,True,True,3,WIND MODE (continue),,False,4 of 5
+126,2,True,True,3,WIND MODE (continue),,False,4 of 5
+127,0,True,False,3,CONTINUE,,False,4 of 5
+127,1,True,True,3,WIND MODE (continue),,False,4 of 5
+127,2,True,True,3,WIND MODE (continue),,False,4 of 5
+128,0,True,False,3,CONTINUE,,False,4 of 5
+128,1,True,True,3,CONTINUE,,False,4 of 5
+128,2,True,True,3,WIND MODE (continue),,False,4 of 5
+129,0,True,False,3,LAND NOW,23.0,True,4 of 5
+129,1,True,True,3,LAND NOW,23.0,True,4 of 5
+129,2,True,True,3,WIND MODE (continue),,False,4 of 5

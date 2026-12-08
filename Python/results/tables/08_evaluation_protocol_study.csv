@@ -1,0 +1,13 @@
+speed_profiles,task,protocol,balanced_accuracy_mean,balanced_accuracy_std,n_windows
+SP1,4-class,random window 5-fold (leaky),0.892228126011436,0.0107551751778303,1839
+SP1,4-class,flight-grouped 5-fold,0.5763771742127259,0.0261567975117772,1839
+SP1,4-class,leave-one-trajectory-out,0.6975787789272807,0.0818115724990373,1839
+SP1,binary,random window 5-fold (leaky),0.8057134319141854,0.0365171205731456,1839
+SP1,binary,flight-grouped 5-fold,0.7357648349300997,0.1457565919708263,1839
+SP1,binary,leave-one-trajectory-out,0.7212990785670013,0.0416948652659927,1839
+all,4-class,random window 5-fold (leaky),0.8246658312447787,0.0069744428002293,3793
+all,4-class,flight-grouped 5-fold,0.6839218836595186,0.0134257327209017,3793
+all,4-class,leave-one-trajectory-out,0.6899124159963674,0.0534854947522706,3793
+all,binary,random window 5-fold (leaky),0.7795906824276078,0.0214833701001554,3793
+all,binary,flight-grouped 5-fold,0.7416425769441926,0.0753016905344478,3793
+all,binary,leave-one-trajectory-out,0.6979099080815526,0.0680883189988123,3793

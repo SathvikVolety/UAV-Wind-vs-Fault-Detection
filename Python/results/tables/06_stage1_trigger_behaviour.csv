@@ -1,0 +1,11 @@
+stage1_features,condition,window_flag_rate,n_windows
+energy,healthy clean,0.010834461923116991,19198
+energy,"healthy, during wind",0.23281569760443,8307
+energy,faulty clean,0.01419533755091429,57695
+energy,"faulty, during wind",0.16959586046926578,22418
+full,healthy clean,0.010105219293676424,19198
+full,"healthy, during wind",0.02227037438305044,8307
+full,faulty clean,0.011838114221336338,57695
+full,"faulty, during wind",0.026362744223391917,22418
+energy,wind episodes detected (>=1 trigger),0.5416666666666666,240
+full,wind episodes detected (>=1 trigger),0.18333333333333332,240

@@ -1,0 +1,25 @@
+Pipeline fitted: 4397 training events, Stage 1 threshold 0.560, Stage 2 threshold tau=0.73
+baseline_clean: tau=0.74
+baseline_wind_aug: tau=0.74
+
+Unseen airframes (D2, D3 - healthy):
+             method              condition  n_decisions  false_alarm_rate
+    baseline_clean                  clean          305             0.977
+    baseline_clean  wind - during episode          134             1.000
+    baseline_clean wind - outside episode          476             0.966
+ baseline_wind_aug                  clean          305             0.984
+ baseline_wind_aug  wind - during episode          134             0.993
+ baseline_wind_aug wind - outside episode          476             0.977
+two_stage_pipeline                  clean          124             0.774
+two_stage_pipeline  wind - during episode           68             0.603
+two_stage_pipeline wind - outside episode          185             0.768
+
+Latency:
+                                     component  median_ms  p95_ms  calls_per_s
+   Stage 1: causal filtering of newest 100 ms      0.069   0.104         10.0
+Stage 1: window statistics + Isolation Forest      6.434   7.913         10.0
+      Stage 2: event features + Random Forest     11.880  14.716          NaN
+Baseline: 126 paper features + stacked SVM/RF     21.501  27.562          0.5
+demo healthy_wind: F0_SV0_SP1_t1_D1_R1.mat + severe wind -> verdict NO FAULT (13% of 15 events say fault)
+demo faulty_wind: F1_SV2_SP1_t1.mat + moderate wind -> verdict FAULT (100% of 15 events say fault)
+Final models saved in /home/claude/proj/Python/models_saved

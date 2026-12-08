@@ -1,0 +1,44 @@
+built 390 flight versions in 25s
+building Stage 2 event tables per fold ...
+  fold t1: 3384 train / 1089 test events (3s)
+  fold t2: 3373 train / 921 test events (3s)
+  fold t3: 3261 train / 1074 test events (3s)
+  fold t4: 3811 train / 525 test events (3s)
+  fold t5: 3656 train / 758 test events (3s)
+61 Stage 2 features
+E1 model comparison ...
+  E1 Logistic Regression    bal.acc calm 0.814 wind 0.797 FAR wind 0.148 (0s)
+  E1 k-NN (k=15)            bal.acc calm 0.798 wind 0.728 FAR wind 0.207 (0s)
+  E1 SVM (RBF)              bal.acc calm 0.856 wind 0.791 FAR wind 0.212 (18s)
+  E1 MLP neural net         bal.acc calm 0.858 wind 0.784 FAR wind 0.212 (5s)
+  E1 Gradient Boosting      bal.acc calm 0.850 wind 0.802 FAR wind 0.113 (28s)
+  E1 Random Forest (ours)   bal.acc calm 0.837 wind 0.790 FAR wind 0.113 (30s)
+E2 confirmation ...
+  rule  k  n  false_confirm_healthy_calm  false_confirm_healthy_wind  fault_confirmed_calm  fault_confirmed_wind  median_time_to_confirm_s
+1 of 1  1  1                       0.467                       0.467                 0.989                 1.000                       8.0
+2 of 2  2  2                       0.233                       0.233                 0.944                 0.950                      13.0
+2 of 3  2  3                       0.267                       0.283                 0.978                 0.967                      13.0
+3 of 3  3  3                       0.100                       0.083                 0.889                 0.867                      18.0
+3 of 4  3  4                       0.200                       0.167                 0.900                 0.906                      18.0
+3 of 5  3  5                       0.233                       0.200                 0.922                 0.917                      18.0
+4 of 5  4  5                       0.067                       0.067                 0.856                 0.850                      23.0
+E3 diagnosis ...
+  E3 fault_class: event bal.acc 0.793, flight-vote 0.841 (chance 0.33)
+  E3 severity: event bal.acc 0.677, flight-vote 0.785 (chance 0.33)
+E4 wind estimation ...
+  E4 wind speed: MAE 1.03 m/s, R2 0.61, severity bal.acc 0.61
+E5 response policy ...
+ faulty  windy   n  correct  median_t_action
+  False  False  30    0.767             31.5
+  False   True  60    0.800             28.5
+   True  False  90    0.922             18.0
+   True   True 180    0.917             18.4
+action                CONTINUE  CONTINUE + MAINTENANCE FLAG  LAND NOW  RETURN TO HOME  WIND MODE (continue)
+faulty true_severity                                                                                       
+False  0                    23                            6        13               0                    48
+True   1                     2                           80         4               0                     4
+       2                     1                           17        11              59                     2
+       3                     4                           15        57               5                     9
+training final Stage 3 + wind models for the demo ...
+  final extension models trained on 3287 fault events and 770 wind events
+DONE

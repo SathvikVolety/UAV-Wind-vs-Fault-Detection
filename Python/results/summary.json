@@ -1,0 +1,79 @@
+{
+  "main_decision_level": {
+    "Two-stage pipeline (proposed)": {
+      "false_alarm_healthy_clean": 0.1384,
+      "false_alarm_healthy_during_wind": 0.1084,
+      "false_alarm_healthy_wind_outside_episode": 0.1341,
+      "wind_induced_false_alarm_increase": -0.03,
+      "detection_faulty_clean": 0.806,
+      "detection_faulty_windy_all": 0.7801,
+      "detection_faulty_during_wind": 0.6938,
+      "balanced_accuracy_clean": 0.8338,
+      "balanced_accuracy_wind": 0.7927,
+      "auc_clean": 0.914,
+      "auc_during_wind": 0.8687,
+      "n_decisions": 4367
+    },
+    "Baseline (paper, clean-trained)": {
+      "false_alarm_healthy_clean": 0.1878,
+      "false_alarm_healthy_during_wind": 0.4964,
+      "false_alarm_healthy_wind_outside_episode": 0.1657,
+      "wind_induced_false_alarm_increase": 0.3086,
+      "detection_faulty_clean": 0.8074,
+      "detection_faulty_windy_all": 0.8114,
+      "detection_faulty_during_wind": 0.8401,
+      "balanced_accuracy_clean": 0.8098,
+      "balanced_accuracy_wind": 0.6719,
+      "auc_clean": 0.871,
+      "auc_during_wind": 0.7467,
+      "n_decisions": 11379
+    },
+    "Baseline + wind augmentation": {
+      "false_alarm_healthy_clean": 0.1846,
+      "false_alarm_healthy_during_wind": 0.2422,
+      "false_alarm_healthy_wind_outside_episode": 0.1717,
+      "wind_induced_false_alarm_increase": 0.0576,
+      "detection_faulty_clean": 0.8496,
+      "detection_faulty_windy_all": 0.8288,
+      "detection_faulty_during_wind": 0.7682,
+      "balanced_accuracy_clean": 0.8325,
+      "balanced_accuracy_wind": 0.763,
+      "auc_clean": 0.8904,
+      "auc_during_wind": 0.8474,
+      "n_decisions": 11379
+    }
+  },
+  "main_flight_level": {
+    "Two-stage pipeline (proposed)": {
+      "healthy_clean_declared_faulty": 0.0667,
+      "healthy_clean_n_flights": 30,
+      "healthy_wind_declared_faulty": 0.0333,
+      "healthy_wind_n_flights": 60,
+      "faulty_clean_declared_faulty": 0.8667,
+      "faulty_clean_n_flights": 90,
+      "faulty_wind_declared_faulty": 0.8222,
+      "faulty_wind_n_flights": 180
+    },
+    "Baseline (paper, clean-trained)": {
+      "healthy_clean_declared_faulty": 0.1,
+      "healthy_clean_n_flights": 30,
+      "healthy_wind_declared_faulty": 0.1,
+      "healthy_wind_n_flights": 60,
+      "faulty_clean_declared_faulty": 0.9111,
+      "faulty_clean_n_flights": 90,
+      "faulty_wind_declared_faulty": 0.8944,
+      "faulty_wind_n_flights": 180
+    },
+    "Baseline + wind augmentation": {
+      "healthy_clean_declared_faulty": 0.1333,
+      "healthy_clean_n_flights": 30,
+      "healthy_wind_declared_faulty": 0.1333,
+      "healthy_wind_n_flights": 60,
+      "faulty_clean_declared_faulty": 0.9111,
+      "faulty_clean_n_flights": 90,
+      "faulty_wind_declared_faulty": 0.8833,
+      "faulty_wind_n_flights": 180
+    }
+  },
+  "baseline_4class_clean_LOTO_accuracy": 0.7078829422620617
+}

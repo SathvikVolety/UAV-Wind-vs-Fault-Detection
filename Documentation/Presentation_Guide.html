@@ -1,0 +1,240 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Presentation Guide</title>
+<style>
+@page{size:A4;margin:14mm}
+body{font-family:Calibri,Arial,sans-serif;color:#1B2A3A;font-size:11.5pt;line-height:1.4;margin:0}
+h1{font-family:Cambria,serif;font-size:24pt;margin:0 0 4px;color:#24384F}
+h2{font-family:Cambria,serif;font-size:16pt;color:#24384F;margin:18px 0 6px;border-bottom:1px solid #D5DCE4;padding-bottom:3px}
+h3{font-size:12.5pt;margin:12px 0 4px;color:#E4572E}
+.say{background:#EEF2F6;border-radius:6px;padding:8px 12px;margin:6px 0;font-style:italic}
+.say b{font-style:normal;color:#2A9D8F}
+table{border-collapse:collapse;width:100%;margin:6px 0;font-size:10.5pt}
+th{background:#24384F;color:#fff;text-align:left;padding:4px 6px}
+td{border:1px solid #D5DCE4;padding:4px 6px;vertical-align:top}
+.k{color:#E4572E;font-weight:bold}
+.pb{page-break-before:always}
+svg{display:block;margin:8px auto;max-width:100%}
+.small{font-size:9.5pt;color:#5C6B7A}
+ul{margin:4px 0 4px 18px;padding:0} li{margin:2px 0}
+.box{border:2px solid #E4572E;border-radius:6px;padding:8px 12px;margin:8px 0}
+</style></head><body>
+
+<h1>Presentation Guide: Wind vs Propeller Fault</h1>
+<p class="small">Two-stage ML detector on DronePropA. Read the box below first. Each slide section has <b>what to say</b> in the grey box.</p>
+
+<div class="box"><b>The whole project in 4 sentences (memorise this)</b><br>
+1. Drones detect damaged propellers from vibration, but wind also causes vibration, so detectors raise false alarms in wind.<br>
+2. Wind and damage overlap in <i>how much</i> the drone vibrates, but differ in <i>how long</i> it lasts, <i>which frequency band</i> rises, and the <i>shape</i> of the vibration.<br>
+3. We built a two-stage detector: an <b>Isolation Forest</b> screens every 100 ms, a <b>Random Forest</b> decides "fault or wind" using 5 s of context and 61 features.<br>
+4. False alarms in wind fell from <span class="k">49.6 % to 10.8 %</span>, with the best balanced accuracy and AUC, tested honestly with leave-one-trajectory-out.</div>
+
+<h2>The big picture (diagram)</h2>
+<svg width="680" height="210" viewBox="0 0 680 210" font-family="Calibri,Arial" font-size="12">
+ <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8A99AB"/></marker></defs>
+ <rect x="5" y="20" width="110" height="60" rx="6" fill="#5C6B7A"/><text x="60" y="45" fill="#fff" text-anchor="middle" font-weight="bold">Raw flight</text><text x="60" y="63" fill="#fff" text-anchor="middle">56 signals, 1 kHz</text>
+ <line x1="115" y1="50" x2="140" y2="50" stroke="#8A99AB" stroke-width="2" marker-end="url(#a)"/>
+ <rect x="142" y="20" width="120" height="60" rx="6" fill="#5C6B7A"/><text x="202" y="40" fill="#fff" text-anchor="middle" font-weight="bold">Preprocess</text><text x="202" y="56" fill="#fff" text-anchor="middle">6 accel, airborne,</text><text x="202" y="70" fill="#fff" text-anchor="middle">+wind, 2 bands, scale</text>
+ <line x1="262" y1="50" x2="287" y2="50" stroke="#8A99AB" stroke-width="2" marker-end="url(#a)"/>
+ <rect x="289" y="20" width="160" height="60" rx="6" fill="#24384F"/><text x="369" y="42" fill="#fff" text-anchor="middle" font-weight="bold">Stage 1: Isolation Forest</text><text x="369" y="60" fill="#fff" text-anchor="middle">30 features, every 0.1 s</text><text x="369" y="74" fill="#fff" text-anchor="middle">"is this unusual?"</text>
+ <line x1="449" y1="50" x2="474" y2="50" stroke="#8A99AB" stroke-width="2" marker-end="url(#a)"/>
+ <text x="461" y="100" text-anchor="middle" font-size="10" fill="#5C6B7A">2 flags or every 5 s</text>
+ <rect x="476" y="20" width="198" height="60" rx="6" fill="#E4572E"/><text x="575" y="42" fill="#fff" text-anchor="middle" font-weight="bold">Stage 2: Random Forest</text><text x="575" y="60" fill="#fff" text-anchor="middle">61 features, 2 s before + 3 s after</text><text x="575" y="74" fill="#fff" text-anchor="middle">"fault or wind?"</text>
+ <line x1="530" y1="80" x2="430" y2="125" stroke="#8A99AB" stroke-width="2" marker-end="url(#a)"/>
+ <line x1="620" y1="80" x2="620" y2="125" stroke="#8A99AB" stroke-width="2" marker-end="url(#a)"/>
+ <rect x="300" y="127" width="200" height="60" rx="6" fill="#2A9D8F"/><text x="400" y="150" fill="#fff" text-anchor="middle" font-weight="bold">Transient (wind)</text><text x="400" y="168" fill="#fff" text-anchor="middle">estimate wind, continue</text>
+ <rect x="520" y="127" width="155" height="60" rx="6" fill="#E4572E"/><text x="597" y="147" fill="#fff" text-anchor="middle" font-weight="bold">Persistent fault</text><text x="597" y="163" fill="#fff" text-anchor="middle">confirm 4 of 5 →</text><text x="597" y="177" fill="#fff" text-anchor="middle">type, severity, action</text>
+</svg>
+
+<h2>Timing plan for the talk (~10–12 min)</h2>
+<table><tr><th>Slides</th><th>Part</th><th>Time</th></tr>
+<tr><td>1–3</td><td>Problem</td><td>1.5 min</td></tr>
+<tr><td>4–5</td><td>Literature + base paper + gap</td><td>1.5 min</td></tr>
+<tr><td>6–10</td><td>Dataset + preprocessing</td><td>2 min</td></tr>
+<tr><td>11–15</td><td>Two-stage pipeline, both forests, features</td><td>2.5 min</td></tr>
+<tr><td>16–20</td><td>Testing (LOTO) + results</td><td>2.5 min</td></tr>
+<tr><td>21–22</td><td>Limitations, future work, conclusion</td><td>1 min</td></tr></table>
+<p class="small">Tip: don't read the slides. Point at the one number that matters on each slide.</p>
+
+<h2 class="pb">Slide by slide: what to say</h2>
+
+<h3>Slide 1 — Title</h3>
+<div class="say">"Our project is about one problem: drone fault detectors can't tell a gust of wind from a damaged propeller. We built a two-stage ML system that can."</div>
+
+<h3>Slide 2 — Problem statement</h3>
+<ul><li>Faults are detectable from vibration (base paper: 97.9 %) but only on indoor, calm data.</li>
+<li>Outdoors, wind also shakes the drone. Two costs: <b>false alarm</b> (drone lands for nothing, users switch alarm off) vs <b>missed fault</b> (crash).</li></ul>
+<div class="say">"The question is not 'is there extra vibration?' but 'is it the air or the aircraft?'"</div>
+
+<h3>Slide 3 — Why energy fails (the key table)</h3>
+<table><tr><th>Property</th><th>Wind</th><th>Fault</th></tr>
+<tr><td>High band (propeller) energy</td><td>+4 to +79 %</td><td>×0.66–1.32 → <b>overlaps</b></td></tr>
+<tr><td>Low band (body) energy</td><td>×1.2–13</td><td>unchanged</td></tr>
+<tr><td>Duration</td><td>6–20 s, then gone</td><td>permanent</td></tr>
+<tr><td>Both bands rise together?</td><td>yes</td><td>no, high band only</td></tr>
+<tr><td>Waveform shape</td><td>unchanged</td><td>changed</td></tr></table>
+<div class="say">"In loudness, wind and damage overlap, so energy alone can't separate them. But wind moves the whole body, fades in seconds, raises both bands together and keeps its shape. A fault is permanent, only affects the propeller band, and changes the shape. Our features measure exactly these four differences."</div>
+<p><b>Example:</b> a gust is like someone shaking your table — everything moves, then it stops. A cracked blade is like a wobbly fan — only the fan's buzz changes, and it never stops.</p>
+
+<h3>Slide 4 — Literature review</h3>
+<div class="say">"Five works matter. The base paper proved faults are detectable on this exact dataset, but only indoors. The dataset paper confirms there's no wind in it. The three wind-aware methods each need something we don't have: a dynamic model of the drone, huge real-flight data, or a wind sensor."</div>
+
+<h3>Slide 5 — Base paper and our gap</h3>
+<ul><li>Base paper: 2 s windows, 21 time-domain statistics, stacked SVM + RF + LR, 97.9 %.</li>
+<li>Our re-implementation trained on calm data: <span class="k">49.6 % false alarms in wind</span>.</li>
+<li>Our 4 contributions: add wind honestly, separate transient vs persistent, turn decisions into actions, honest testing.</li></ul>
+
+<h3>Slide 6 — Dataset (DronePropA)</h3>
+<ul><li>130 flights, each a <b>56 × N</b> matrix at 1 kHz (N = 50k–100k samples ≈ 50–100 s).</li>
+<li>F0 healthy, F1 edge cut, F2 crack, F3 surface cut; SV1–3 severity; t1–t5 flight paths; D1 has all faults.</li>
+<li>Filename = label. <b>F2_SV3_SP1_t1_D1_R1</b> = crack, severe, fast, diagonal path, drone 1, repeat 1.</li>
+<li>Raw size: 56 × 10.06 M samples ≈ 563 M values, 4.3 GB.</li></ul>
+
+<h3>Slide 7 — Making it ours</h3>
+<ul><li>Keep <b>6 channels</b> = 2 IMUs × (x, y, z) accelerometer. Drop position/attitude (they'd leak the flight path).</li>
+<li><b>Inject wind</b> using the MIL-F-8785C Dryden model (military flight standard): 2 episodes per flight, 2–9 m/s, 6–20 s. Every flight now exists 3 times → <b>390 versions, 260 wind episodes</b>.</li>
+<li>Validated: our wind spectrum matches the standard within 1–2 %.</li></ul>
+<div class="say">"We couldn't fly outdoors, so we added physically correct wind to the real recordings, and proved the wind matches the military standard."</div>
+
+<h3>Slides 8–10 — Preprocessing (6 steps)</h3>
+<svg width="680" height="70" viewBox="0 0 680 70" font-family="Calibri,Arial" font-size="11">
+ <g fill="#24384F"><rect x="0" y="5" width="105" height="55" rx="5"/><rect x="115" y="5" width="105" height="55" rx="5"/><rect x="230" y="5" width="105" height="55" rx="5"/><rect x="345" y="5" width="105" height="55" rx="5" fill="#2A9D8F"/><rect x="460" y="5" width="105" height="55" rx="5"/><rect x="575" y="5" width="105" height="55" rx="5"/></g>
+ <g fill="#fff" text-anchor="middle" font-weight="bold"><text x="52" y="28">1 Slice</text><text x="167" y="28">2 Transpose</text><text x="282" y="28">3 Airborne cut</text><text x="397" y="28">4 Add wind</text><text x="512" y="28">5 Band split</text><text x="627" y="28">6 Scale</text></g>
+ <g fill="#fff" text-anchor="middle"><text x="52" y="46">56×N → 6×N</text><text x="167" y="46">6×N → N×6</text><text x="282" y="46">−16 % samples</text><text x="397" y="46">into raw signal</text><text x="512" y="46">HF | LF</text><text x="627" y="46">healthy IQR</text></g>
+</svg>
+<table><tr><th>Step</th><th>Why (say this)</th></tr>
+<tr><td>Slice 6 accel rows</td><td>That's where an unbalanced propeller shows up.</td></tr>
+<tr><td>Transpose</td><td>Rows become moments in time, as ML libraries expect.</td></tr>
+<tr><td>Airborne cut</td><td>Height &gt; 0.12 m and motor &gt; 0.35, trim 1 s each end. Removes take-off/landing (violent, unrelated to propeller).</td></tr>
+<tr><td>Add wind</td><td>Wind is in the signal before any processing in real life.</td></tr>
+<tr><td>Band split</td><td><b>HF 5–250 Hz = propeller</b> (blades passing many times a second). <b>LF 0.3–5 Hz = body</b> (drone pushed by drag). Causal filter = only past samples, can run on the drone.</td></tr>
+<tr><td>Scale (IQR)</td><td>IQR ignores outliers; global not per-flight (per-flight would erase loudness); fitted on healthy training flights only (no leakage).</td></tr></table>
+<p><b>Result:</b> 8,458,015 samples × 6 channels, 203 MB (≈ 91 % smaller than raw).</p>
+
+<h2 class="pb">Slide 11 — The two-stage pipeline</h2>
+<p><b>Analogy:</b> a <b>smoke alarm</b> (Stage 1, cheap, always on, says "something's different") + a <b>fire inspector</b> (Stage 2, slow and thorough, comes only when called, decides what it is).</p>
+<ul><li>Stage 1 runs 10× per second (6.3 ms). Stage 2 runs ~11× per minute (11.9 ms), so it can afford 5 s of data and 61 features.</li>
+<li>Event = 2 flags in a row, <b>or a forced audit every 5 s</b>.</li>
+<li>Why the audit? Stage 1 flags 23 % of windows in wind but only 1.4 % of faulty windows → faults barely look "unusual". Without the audit, faults would rarely be checked (0.793 → 0.741).</li></ul>
+<div class="say">"The cheap model watches all the time, the expensive one looks only when needed. One model doing both would be too slow or too shallow."</div>
+
+<h2>Isolation Forest (Stage 1) — explained simply</h2>
+<p><b>Goal:</b> find unusual windows without any labels. Trained only on <b>healthy, calm</b> flights, so it only knows "normal".</p>
+<p><b>Idea:</b> keep cutting the data with random straight cuts. A normal point sits in a crowd → needs <b>many</b> cuts to be alone. An odd point sits alone → isolated in <b>few</b> cuts. <b>Few cuts = anomaly.</b></p>
+<svg width="680" height="230" viewBox="0 0 680 230" font-family="Calibri,Arial" font-size="11">
+ <rect x="10" y="10" width="300" height="200" fill="#F7F9FB" stroke="#D5DCE4"/>
+ <text x="160" y="225" text-anchor="middle" fill="#5C6B7A">feature 1: HF energy →</text>
+ <g fill="#2A9D8F"><circle cx="90" cy="130" r="4"/><circle cx="100" cy="120" r="4"/><circle cx="110" cy="138" r="4"/><circle cx="95" cy="145" r="4"/><circle cx="120" cy="125" r="4"/><circle cx="105" cy="110" r="4"/><circle cx="125" cy="140" r="4"/><circle cx="85" cy="118" r="4"/><circle cx="115" cy="150" r="4"/><circle cx="130" cy="115" r="4"/></g>
+ <circle cx="260" cy="45" r="6" fill="#E4572E"/><text x="250" y="35" fill="#E4572E" font-weight="bold" text-anchor="end">gust window</text>
+ <line x1="200" y1="10" x2="200" y2="210" stroke="#E4572E" stroke-width="2" stroke-dasharray="5,3"/><text x="204" y="200" fill="#E4572E">cut 1</text>
+ <line x1="200" y1="80" x2="310" y2="80" stroke="#E4572E" stroke-width="2" stroke-dasharray="5,3"/><text x="270" y="95" fill="#E4572E">cut 2 → isolated!</text>
+ <line x1="108" y1="10" x2="108" y2="210" stroke="#8A99AB" stroke-dasharray="3,3"/><line x1="10" y1="128" x2="200" y2="128" stroke="#8A99AB" stroke-dasharray="3,3"/><line x1="96" y1="10" x2="96" y2="210" stroke="#8A99AB" stroke-dasharray="3,3"/><line x1="10" y1="135" x2="200" y2="135" stroke="#8A99AB" stroke-dasharray="3,3"/>
+ <text x="40" y="190" fill="#2A9D8F">normal crowd: needs</text><text x="40" y="203" fill="#2A9D8F">10–12 cuts</text>
+ <g font-size="12" fill="#1B2A3A">
+ <text x="340" y="35" font-weight="bold">How it is used in our project</text>
+ <text x="340" y="58">1. Each 200 ms window → 30 features</text>
+ <text x="352" y="73">(3 HF + 2 LF energy stats × 6 channels)</text>
+ <text x="340" y="96">2. 100 trees, each on 256 random windows</text>
+ <text x="340" y="119">3. Score s = 2^(−avg path length / c(256))</text>
+ <text x="352" y="134">s near 1 = anomaly</text>
+ <text x="340" y="157">4. Threshold = 99th percentile on held-out</text>
+ <text x="352" y="172">healthy flights → ~1 % false flags</text>
+ <text x="340" y="195">5. 2 flags in a row → open event → Stage 2</text>
+ </g>
+</svg>
+<p><b>Example:</b> in calm flight, every window has similar energy — it hides in the crowd. During a severe gust, low-band energy is far higher than anything seen in training — one or two cuts on that feature isolate it → high score → flag.</p>
+<p><b>Why Isolation Forest?</b> needs no fault labels (fires for any disturbance), learns combinations of features (better than 30 hand-set thresholds), and is fast (6.3 ms).</p>
+<div class="say">"Stage 1 is an Isolation Forest trained only on healthy calm flights. It isolates points with random cuts; unusual windows get isolated in few cuts and score high. The threshold allows 1 % false flags on healthy data. It turned out to detect wind, not faults — which is why the 5-second audit exists."</div>
+
+<h2 class="pb">Random Forest (Stage 2) — explained simply</h2>
+<p><b>Goal:</b> supervised classification of each event: <b>1 = persistent fault</b>, <b>2 = transient (wind)</b>. Labels come from the filename (F0 = healthy, F1–F3 = fault).</p>
+<p><b>Idea:</b> one decision tree asks yes/no questions ("is kurtosis on channel 5 &gt; 3.2?") and overfits easily. A <b>forest</b> trains <b>200 different trees</b> and averages their votes. Each tree is different because:</p>
+<ul><li><b>Random rows:</b> each tree trains on a bootstrap sample of the events (drawn with replacement).</li>
+<li><b>Random columns:</b> at every split only √61 ≈ <b>8 of the 61 features</b> are allowed to compete. The best split is picked by <b>Gini impurity</b> (how mixed the classes are).</li></ul>
+<svg width="680" height="215" viewBox="0 0 680 215" font-family="Calibri,Arial" font-size="11">
+ <defs><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8A99AB"/></marker></defs>
+ <rect x="250" y="5" width="180" height="34" rx="5" fill="#24384F"/><text x="340" y="27" fill="#fff" text-anchor="middle" font-weight="bold">One event → 61 features</text>
+ <line x1="340" y1="39" x2="90" y2="70" stroke="#8A99AB" marker-end="url(#b)"/><line x1="340" y1="39" x2="260" y2="70" stroke="#8A99AB" marker-end="url(#b)"/><line x1="340" y1="39" x2="590" y2="70" stroke="#8A99AB" marker-end="url(#b)"/>
+ <g><rect x="20" y="72" width="140" height="62" rx="5" fill="#EEF2F6" stroke="#8A99AB"/><text x="90" y="92" text-anchor="middle" font-weight="bold">Tree 1</text><text x="90" y="108" text-anchor="middle">kurtosis_ch5 &gt; 3.2?</text><text x="90" y="124" text-anchor="middle" fill="#E4572E">P(fault) = 0.9</text></g>
+ <g><rect x="190" y="72" width="140" height="62" rx="5" fill="#EEF2F6" stroke="#8A99AB"/><text x="260" y="92" text-anchor="middle" font-weight="bold">Tree 2</text><text x="260" y="108" text-anchor="middle">corr_lf_hf &gt; 0.6?</text><text x="260" y="124" text-anchor="middle" fill="#E4572E">P(fault) = 0.7</text></g>
+ <text x="420" y="108" text-anchor="middle" font-size="18" fill="#8A99AB">· · ·</text>
+ <g><rect x="520" y="72" width="140" height="62" rx="5" fill="#EEF2F6" stroke="#8A99AB"/><text x="590" y="92" text-anchor="middle" font-weight="bold">Tree 200</text><text x="590" y="108" text-anchor="middle">crest_ch4 &gt; 5.1?</text><text x="590" y="124" text-anchor="middle" fill="#E4572E">P(fault) = 0.8</text></g>
+ <line x1="90" y1="134" x2="330" y2="160" stroke="#8A99AB" marker-end="url(#b)"/><line x1="260" y1="134" x2="335" y2="160" stroke="#8A99AB" marker-end="url(#b)"/><line x1="590" y1="134" x2="350" y2="160" stroke="#8A99AB" marker-end="url(#b)"/>
+ <rect x="200" y="162" width="280" height="44" rx="5" fill="#E4572E"/><text x="340" y="181" fill="#fff" text-anchor="middle" font-weight="bold">Average = P(fault) = 0.81</text><text x="340" y="198" fill="#fff" text-anchor="middle">0.81 ≥ τ = 0.73 → FAULT</text>
+</svg>
+<p><b>Why τ = 0.73 and not 0.5?</b> 75 % of events come from faulty flights; τ was tuned (inside training folds only) to maximise balanced accuracy.</p>
+<p><b>Example:</b> a gust event: energy rises in both bands (corr_lf_hf high), fades within 3 s, shape unchanged → most trees vote "transient" → P(fault) = 0.2 → wind. A crack: only HF changes, kurtosis and crest jump, doesn't fade → trees vote "fault" → P(fault) = 0.85 → fault.</p>
+<p><b>Why Random Forest?</b> we tested 6 classifiers — all within 0.073 balanced accuracy, so the features matter more than the model. RF ties for the lowest false alarms in wind (11.3 %), needs little tuning, needs no scaling, and gives feature importance.</p>
+<div class="say">"Stage 2 is a Random Forest of 200 trees. Each tree sees a random sample of events and only 8 random features at each split, so the trees are different and their average doesn't overfit. It outputs a probability of fault, and we call it a fault above 0.73."</div>
+
+<h2>Slides 12–15 — The features</h2>
+<table><tr><th>Stage</th><th>Features</th><th>Count</th></tr>
+<tr><td>Stage 1</td><td>log RMS, log variance, log peak-to-peak (HF) + log RMS, log peak-to-peak (LF), each × 6 channels</td><td>3×6 + 2×6 = <b>30</b></td></tr>
+<tr><td>2-A Decay</td><td>ts_var, rrec for HF and LF — does it fade?</td><td>2×2 = 4</td></tr>
+<tr><td>2-B Onset</td><td>change vs 2 s before, level vs healthy, unsteadiness</td><td>7</td></tr>
+<tr><td>2-C Coupling</td><td>corr_lf_hf — do both bands rise together?</td><td>1</td></tr>
+<tr><td>2-D Shape</td><td>kurtosis, crest, zero-crossings, Hjorth mobility & complexity × 6 ch + 5 changes</td><td>5×6+5 = 35</td></tr>
+<tr><td>2-E Energy</td><td>log RMS per channel per band</td><td>2×6 = 12</td></tr>
+<tr><td>2-F Context</td><td>trigger or audit, max Stage 1 score</td><td>2 → <b>61</b></td></tr></table>
+<p><b>How counts arise:</b> pick a question → pick 1–5 measurements → apply to bands/channels → count. <b>Why relevant:</b> (1) each group answers one physics difference; (2) shape carries <b>68.3 %</b> of the forest's decision; (3) decay alone = 0.50 (coin flip) — that failure is why shape & coupling were added.</p>
+
+<h2 class="pb">Slide 16 — How we tested: LOTO</h2>
+<svg width="680" height="150" viewBox="0 0 680 150" font-family="Calibri,Arial" font-size="11">
+ <g font-weight="bold" text-anchor="middle" fill="#5C6B7A"><text x="160" y="14">t1 diagonal</text><text x="270" y="14">t2 square</text><text x="380" y="14">t3 stepped</text><text x="490" y="14">t4 climb</text><text x="600" y="14">t5 yawing</text></g>
+ <g font-size="11"><text x="10" y="40">Round 1</text><text x="10" y="65">Round 2</text><text x="10" y="90">Round 3</text><text x="10" y="115">Round 4</text><text x="10" y="140">Round 5</text></g>
+ <g>
+ <rect x="110" y="25" width="100" height="20" fill="#E4572E"/><rect x="220" y="25" width="100" height="20" fill="#2A9D8F"/><rect x="330" y="25" width="100" height="20" fill="#2A9D8F"/><rect x="440" y="25" width="100" height="20" fill="#2A9D8F"/><rect x="550" y="25" width="100" height="20" fill="#2A9D8F"/>
+ <rect x="110" y="50" width="100" height="20" fill="#2A9D8F"/><rect x="220" y="50" width="100" height="20" fill="#E4572E"/><rect x="330" y="50" width="100" height="20" fill="#2A9D8F"/><rect x="440" y="50" width="100" height="20" fill="#2A9D8F"/><rect x="550" y="50" width="100" height="20" fill="#2A9D8F"/>
+ <rect x="110" y="75" width="100" height="20" fill="#2A9D8F"/><rect x="220" y="75" width="100" height="20" fill="#2A9D8F"/><rect x="330" y="75" width="100" height="20" fill="#E4572E"/><rect x="440" y="75" width="100" height="20" fill="#2A9D8F"/><rect x="550" y="75" width="100" height="20" fill="#2A9D8F"/>
+ <rect x="110" y="100" width="100" height="20" fill="#2A9D8F"/><rect x="220" y="100" width="100" height="20" fill="#2A9D8F"/><rect x="330" y="100" width="100" height="20" fill="#2A9D8F"/><rect x="440" y="100" width="100" height="20" fill="#E4572E"/><rect x="550" y="100" width="100" height="20" fill="#2A9D8F"/>
+ <rect x="110" y="125" width="100" height="20" fill="#2A9D8F"/><rect x="220" y="125" width="100" height="20" fill="#2A9D8F"/><rect x="330" y="125" width="100" height="20" fill="#2A9D8F"/><rect x="440" y="125" width="100" height="20" fill="#2A9D8F"/><rect x="550" y="125" width="100" height="20" fill="#E4572E"/>
+ </g>
+</svg>
+<p class="small" style="text-align:center"><span style="color:#2A9D8F">■ train (288 flight versions)</span> &nbsp; <span style="color:#E4572E">■ test (72, a path never seen)</span> — 5 rounds pooled → 4,367 decisions</p>
+<ul><li>Everything (scaler, both forests, both thresholds) is fitted on the training paths only.</li>
+<li>Why: a random split puts pieces of the same flight in train and test → the model recognises the flight, not the fault. Same reference model: <b>89 % random split vs 70 % LOTO</b> → 19 points were leakage.</li>
+<li><b>Exam analogy:</b> teach chapters 1–4, examine on chapter 5.</li></ul>
+
+<h3>Metrics (slide 16) — why not plain accuracy</h3>
+<ul><li><b>False alarm rate</b> = healthy drones wrongly called faulty (what we reduce). <b>Detection rate</b> = faults caught.</li>
+<li><b>Balanced accuracy</b> = (detection + correct-healthy) / 2. Plain accuracy is useless: 75 % of data is faulty, so "always fault" = 75 %.</li>
+<li><b>AUC</b> = chance a faulty event scores higher than a healthy one; doesn't depend on the threshold. 0.5 = random, 1 = perfect.</li></ul>
+
+<h2>Slides 17–18 — Results (say these numbers)</h2>
+<table><tr><th>Metric</th><th>Reference</th><th>Ref. + wind</th><th>Ours</th></tr>
+<tr><td>False alarms, wind</td><td>49.6 %</td><td>24.2 %</td><td><b>10.8 %</b></td></tr>
+<tr><td>False alarms, calm</td><td>18.8 %</td><td>18.5 %</td><td><b>13.8 %</b></td></tr>
+<tr><td>Balanced acc., wind</td><td>0.672</td><td>0.763</td><td><b>0.793</b></td></tr>
+<tr><td>Balanced acc., calm</td><td>0.810</td><td>0.832</td><td><b>0.834</b></td></tr>
+<tr><td>AUC, wind</td><td>0.747</td><td>0.847</td><td><b>0.869</b></td></tr>
+<tr><td>Detection, wind</td><td>84.0 %</td><td>76.8 %</td><td>69.4 %</td></tr></table>
+<div class="say">"False alarms in wind fall from one in two to one in ten. The reference catches more faults in wind, 84 %, but only by shouting fault at half the healthy drones — balanced accuracy shows ours is better overall. And stronger wind makes the reference worse, 36 to 63 %, but ours better, 13 to 9 %, because a strong gust is more clearly a gust."</div>
+<p><b>Worked check:</b> ours in wind: (69.4 + (100 − 10.8)) / 2 = 79.3 % → 0.793. Reference: (84.0 + 50.4) / 2 = 0.672.</p>
+
+<h2 class="pb">Slide 19 — Ablations &amp; model comparison</h2>
+<ul><li><b>Ablation</b> = remove one part, see how much worse it gets.</li>
+<li>Only decay features: 0.50 (coin flip). No audit: 0.741. Buffer 1 s → 3 s → 5 s: 0.715 → 0.793 → 0.826 (3 s chosen: faster reaction).</li>
+<li>6 classifiers within 0.073 → features do the work. SVM/MLP: double false alarms (21 %).</li></ul>
+
+<h2>Slide 20 — Response layer</h2>
+<ul><li><b>4 of 5 rule:</b> act only if 4 of the last 5 decisions say fault. Healthy flights with a false alarm: <b>47 % → 6.7 %</b>; faults still confirmed: 85 % (median 23 s).</li>
+<li>Then Random Forests name fault type (84 %), severity (79 %), and estimate wind (error 1.24 m/s).</li>
+<li>Actions: wind &lt; 4 → continue; wind ≥ 4 → wind mode; mild → maintenance flag; medium → return home; severe → land now.</li>
+<li>93 % of healthy flights keep flying (53 % without confirmation).</li></ul>
+<div class="box"><b>Be honest if asked:</b> 15 % of faulty flights are never confirmed — including about 23 % of <b>severe</b> faults (not "mostly mild" as one slide says). Say: "That's our biggest safety limitation; it's the price of keeping 93 % of healthy drones flying."</div>
+
+<h2>Slides 21–22 — Limitations, future work, conclusion</h2>
+<ul><li><b>Limitations:</b> wind is simulated; new drones (D2/D3) still get 60–77 % false alarms; detection in wind 69 %; confirmation takes 23 s.</li>
+<li><b>Future:</b> outdoor flights; 30 s per-drone calibration hover; connect to autopilot failsafes; per-rotor localisation.</li></ul>
+<div class="say">"Wind and damage overlap in energy but differ in persistence, band coupling and shape. Our two-stage detector cuts false alarms in wind from 49.6 to 10.8 percent with the best balanced accuracy and AUC, tested with leave-one-trajectory-out. Thank you."</div>
+
+<h2>Quick answers to likely questions</h2>
+<table><tr><th>Question</th><th>Answer</th></tr>
+<tr><td>Why only 6 channels, not 12?</td><td>2 IMUs × 3 axes = 6. After band split there are 12 signals; HF gets 3 stats, LF gets 2 → 30.</td></tr>
+<tr><td>Why not deep learning?</td><td>120 flights from one drone; windows of one flight are near-identical → a network memorises flights.</td></tr>
+<tr><td>Why not the paper's 97.9 %?</td><td>Different features/sampling; we didn't reproduce it. Our re-implementation under the same test as ours gets 70 % (LOTO).</td></tr>
+<tr><td>Is the wind realistic?</td><td>Dryden model from MIL-F-8785C; spectrum matches within 1–2 %. But it's simulated — biggest limitation.</td></tr>
+<tr><td>Why τ = 0.73?</td><td>Tuned inside training folds for balanced accuracy; data is 75 % faulty.</td></tr>
+<tr><td>Why low-band has no variance?</td><td>Variance removes the window mean, which is exactly the slow push from wind. RMS keeps it.</td></tr>
+<tr><td>Dataset size?</td><td>Raw 56 × 10.06 M (4.3 GB) → 8.46 M × 6 (203 MB) → 390 versions → 4,367 × 61 test decisions.</td></tr></table>
+<p class="small">Good luck!</p>
+</body></html>
